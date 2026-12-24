@@ -1,0 +1,10 @@
+server:
+  port: 6001
+
+spring:
+  application:
+    name: myapp
+  security:
+    user:
+      name: admin
+      password: admin
