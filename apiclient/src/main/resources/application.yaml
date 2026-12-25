@@ -1,3 +1,35 @@
 spring:
   application:
     name: apiclient
+  main:
+    # a console app that only makes calls, so no web server is started
+    web-application-type: none
+  http:
+    serviceclient:
+      myapp:
+        base-url: http://localhost:6001
+  security:
+    oauth2:
+      client:
+        registration:
+          auth0:
+            # The Machine to Machine application in Auth0
+            client-id: qWu0lI7CDL3NPqg8nJMydwwQfj9lgFlh
+            # Read from GCP Secret Manager at startup, never written in this file
+            client-secret: ${sm@auth0-client-secret}
+            authorization-grant-type: client_credentials
+        provider:
+          auth0:
+            token-uri: https://dev-ucswg7inuq72bqai.us.auth0.com/oauth/token
+
+auth0:
+  # Which API the token is for: must match "audiences" in myapp
+  audience: https://myapp-api
+
+---
+# Turns on ${sm@...}, which reads a secret from GCP Secret Manager. Off in tests, so they need no GCP account.
+spring:
+  config:
+    activate:
+      on-profile: "!test"
+    import: sm@
