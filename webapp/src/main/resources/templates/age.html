@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>webapp</title>
+</head>
+<body>
+    <h1>Hello, <span th:text="${name}">name</span></h1>
+
+    <form th:action="@{/age}" method="post">
+        <label>Date of birth (yyyy-MM-dd) <input name="dob" required></label>
+        <button>Get my age</button>
+    </form>
+
+    <p th:if="${age}">You are <span th:text="${age}">0</span> years old</p>
+    <p th:if="${error}" th:text="${error}">error</p>
+
+    <form th:action="@{/logout}" method="post">
+        <button>Logout</button>
+    </form>
+</body>
+</html>

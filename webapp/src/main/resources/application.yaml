@@ -1,0 +1,37 @@
+server:
+  port: 6002
+
+spring:
+  application:
+    name: webapp
+  http:
+    serviceclient:
+      myapp:
+        base-url: http://localhost:6001
+  security:
+    oauth2:
+      client:
+        registration:
+          auth0:
+            # The Regular Web Application in Auth0
+            client-id: FpKJibuj4xtnp3hM8i0l2yGUW9QQdjGZ
+            # Read from GCP Secret Manager at startup, never written in this file
+            client-secret: ${sm@auth0-webapp-client-secret}
+            # openid asks for an ID token; profile and email put the user's name and email in it
+            scope: openid, profile, email
+        provider:
+          auth0:
+            # Spring finds Auth0's login, token and logout addresses from here
+            issuer-uri: https://dev-ucswg7inuq72bqai.us.auth0.com/
+
+auth0:
+  # Which API the access token is for: must match "audiences" in myapp
+  audience: https://myapp-api
+
+---
+# Turns on ${sm@...}, which reads a secret from GCP Secret Manager. Off in tests, so they need no GCP account.
+spring:
+  config:
+    activate:
+      on-profile: "!test"
+    import: sm@

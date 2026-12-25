@@ -1,0 +1,12 @@
+# The tests need no GCP account and no real secret
+spring:
+  cloud:
+    gcp:
+      secretmanager:
+        enabled: false
+  security:
+    oauth2:
+      client:
+        registration:
+          auth0:
+            client-secret: test-secret
