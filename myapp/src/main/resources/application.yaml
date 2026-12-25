@@ -5,6 +5,10 @@ spring:
   application:
     name: myapp
   security:
-    user:
-      name: admin
-      password: admin
+    oauth2:
+      resourceserver:
+        jwt:
+          # Who issues the tokens: must match the token's "iss" exactly, including the trailing /
+          issuer-uri: https://dev-ucswg7inuq72bqai.us.auth0.com/
+          # Who the tokens are for: the Identifier of the myapp API in Auth0
+          audiences: https://myapp-api
