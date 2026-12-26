@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" style="max-width:100%;max-height:100vh;height:auto">
+<title>Who does what in the login?</title>
+<rect width="1920" height="1080" fill="#ffffff"/>
+<rect x="0" y="0" width="1920" height="80" fill="#eaeef3"/>
+<text x="48" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" fill="#1f2328" textLength="358" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Who does what in the login?</text>
+<text x="1518" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" fill="#575e68" textLength="354" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Login in a single page application</text>
+<text x="90" y="195.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="193" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Our index.html</text>
+<text x="710" y="195.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="196" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Auth0&#x27;s library</text>
+<path d="M90 241L1830 241" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="90" y="308.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="285" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Calls loginWithRedirect</text>
+<text x="710" y="308.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="811" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Makes the code_verifier, the state and the nonce, and stores them</text>
+<path d="M90 354L1830 354" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="710" y="421.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="625" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Hashes the code_verifier, and opens the login page</text>
+<path d="M90 467L1830 467" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="90" y="534.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Calls handleRedirectCallback</text>
+<text x="710" y="534.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="209" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Checks the state</text>
+<path d="M90 580L1830 580" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="710" y="647.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="657" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Exchanges the code for tokens, with the code_verifier</text>
+<path d="M90 693L1830 693" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="710" y="760.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="828" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Checks the ID token and its nonce, and keeps the tokens in memory</text>
+<path d="M90 806L1830 806" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="90" y="873.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="273" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Calls getTokenSilently</text>
+<text x="710" y="873.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="312" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Returns the access token</text>
+<path d="M90 919L1830 919" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="90" y="986.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="247" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Calls the myapp API</text>
+<path d="M90 1032L1830 1032" stroke="#cdd3db" stroke-width="2" fill="none"/>
+</svg>

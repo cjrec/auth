@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" style="max-width:100%;max-height:100vh;height:auto">
+<title>Three applications, one API</title>
+<rect width="1920" height="1080" fill="#ffffff"/>
+<rect x="0" y="0" width="1920" height="80" fill="#eaeef3"/>
+<text x="48" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" fill="#1f2328" textLength="345" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Three applications, one API</text>
+<text x="1518" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" fill="#575e68" textLength="354" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Login in a single page application</text>
+<text x="465" y="231" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="114" lengthAdjust="spacingAndGlyphs" xml:space="preserve">apiclient</text>
+<text x="895" y="231" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="107" lengthAdjust="spacingAndGlyphs" xml:space="preserve">webapp</text>
+<text x="1375" y="231" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="98" lengthAdjust="spacingAndGlyphs" xml:space="preserve">spaapp</text>
+<path d="M65 280L1855 280" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="65" y="351" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="173" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Type in Auth0</text>
+<text x="465" y="351" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="249" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Machine to Machine</text>
+<text x="895" y="351" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="303" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Regular Web Application</text>
+<text x="1375" y="351" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="288" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Single Page Application</text>
+<path d="M65 400L1855 400" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="65" y="471" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="155" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Who logs in?</text>
+<text x="465" y="471" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="188" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The application</text>
+<text x="895" y="471" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="79" lengthAdjust="spacingAndGlyphs" xml:space="preserve">A user</text>
+<text x="1375" y="471" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="79" lengthAdjust="spacingAndGlyphs" xml:space="preserve">A user</text>
+<path d="M65 520L1855 520" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="65" y="591" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="57" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Flow</text>
+<text x="465" y="591" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="214" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Client credentials</text>
+<text x="895" y="591" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="232" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Authorization code</text>
+<text x="1375" y="591" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="232" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Authorization code</text>
+<path d="M65 640L1855 640" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="65" y="711" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="170" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Client secret?</text>
+<text x="465" y="711" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="46" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Yes</text>
+<text x="895" y="711" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="46" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Yes</text>
+<text x="1375" y="711" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="175" lengthAdjust="spacingAndGlyphs" xml:space="preserve">No, only PKCE</text>
+<path d="M65 760L1855 760" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="65" y="831" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="279" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Where are the tokens?</text>
+<text x="465" y="831" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="210" lengthAdjust="spacingAndGlyphs" xml:space="preserve">In the application</text>
+<text x="895" y="831" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="167" lengthAdjust="spacingAndGlyphs" xml:space="preserve">On the server</text>
+<text x="1375" y="831" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="138" lengthAdjust="spacingAndGlyphs" xml:space="preserve">In the page</text>
+<path d="M65 880L1855 880" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="65" y="951" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="188" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CORS needed?</text>
+<text x="465" y="951" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="36" lengthAdjust="spacingAndGlyphs" xml:space="preserve">No</text>
+<text x="895" y="951" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="36" lengthAdjust="spacingAndGlyphs" xml:space="preserve">No</text>
+<text x="1375" y="951" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="46" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Yes</text>
+<path d="M65 1000L1855 1000" stroke="#cdd3db" stroke-width="2" fill="none"/>
+</svg>

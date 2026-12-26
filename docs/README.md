@@ -54,3 +54,26 @@ The time shows where the diagram first appears. Video 1 has no diagrams.
 | [What happens with PKCE](video6/pkce.svg?raw=true) | From the `code_verifier` to the tokens, in 7 steps | 13:01 |
 | [A stolen code, without the right code_verifier](video6/stolen-code.svg?raw=true) | Why PKCE helps, although there is a client secret | 13:54 |
 | [Three values, three checks](video6/state-nonce-pkce.svg?raw=true) | What each value makes sure, who creates it, and who checks it | 21:04 |
+
+## Video 7: Login in a single page application
+
+| Diagram | What it shows | Time |
+|---|---|---|
+| [Login in a single page application](video7/login-flow.svg?raw=true) | The whole login and the call to `myapp`, in 12 steps. The colours show who makes each request | 7:30 |
+| [Who does what in the login?](video7/who-does-what.svg?raw=true) | What our `index.html` does, and what the library of Auth0 does | 4:51 |
+| [The same login, in two applications](video7/webapp-and-spaapp.svg?raw=true) | `webapp` and `spaapp`, side by side | 8:53 |
+| [Is it the same origin?](video7/origins.svg?raw=true) | What the browser compares: scheme, host name and port | 10:53 |
+| [The browser asks first: CORS](video7/cors.svg?raw=true) | The preflight and the real request, in 8 steps | 11:40 |
+| [Why the login failed on 127.0.0.1](video7/invalid-state.svg?raw=true) | Two addresses, two storages, in 5 steps | 15:33 |
+| [Three applications, one API](video7/three-applications.svg?raw=true) | `apiclient`, `webapp` and `spaapp`: who logs in, the secret, and the tokens | 18:36 |
+
+## Video 8: The spaapp login in the developer tools
+
+| Diagram | What it shows | Time |
+|---|---|---|
+| [Login in a single page application](video7/login-flow.svg?raw=true) | The whole login and the call to `myapp`, in 12 steps. The same diagram as in video 7 | 0:00 |
+| [Real values from one login](video8/real-hash.svg?raw=true) | The hash of the `code_verifier` is the `code_challenge` | 2:49 |
+| [Inside the access token](video8/access-token.svg?raw=true) | Every field, with its meaning | 3:41 |
+| [What happens after a reload](video8/after-a-reload.svg?raw=true) | The hidden request to Auth0, in 5 steps | 8:18 |
+| [Where is what?](video8/where-is-what.svg?raw=true) | What each storage of the browser holds: during the login, after it, and after a reload | 8:00 |
+| [What does the browser see?](video8/webapp-and-spaapp.svg?raw=true) | `webapp` in video 6 and `spaapp` in video 8, side by side | 10:00 |

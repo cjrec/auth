@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" style="max-width:100%;max-height:100vh;height:auto">
+<title>The same login, in two applications</title>
+<rect width="1920" height="1080" fill="#ffffff"/>
+<rect x="0" y="0" width="1920" height="80" fill="#eaeef3"/>
+<text x="48" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" fill="#1f2328" textLength="439" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The same login, in two applications</text>
+<text x="1518" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" fill="#575e68" textLength="354" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Login in a single page application</text>
+<text x="660" y="291" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="232" lengthAdjust="spacingAndGlyphs" xml:space="preserve">webapp (video 5)</text>
+<text x="1240" y="291" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="98" lengthAdjust="spacingAndGlyphs" xml:space="preserve">spaapp</text>
+<path d="M100 340L1820 340" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="100" y="411" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="369" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Makes state and code_verifier</text>
+<text x="660" y="411" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="131" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The server</text>
+<text x="1240" y="411" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="274" lengthAdjust="spacingAndGlyphs" xml:space="preserve">JavaScript in the page</text>
+<path d="M100 460L1820 460" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="100" y="531" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="343" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Keeps them during the login</text>
+<text x="660" y="531" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="311" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The session on the server</text>
+<text x="1240" y="531" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="369" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The session storage of the tab</text>
+<path d="M100 580L1820 580" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="100" y="651" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="306" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Sends the code to Auth0</text>
+<text x="660" y="651" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="373" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The server, with a client secret</text>
+<text x="1240" y="651" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="364" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The browser, without a secret</text>
+<path d="M100 700L1820 700" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="100" y="771" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="212" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Keeps the tokens</text>
+<text x="660" y="771" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="131" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The server</text>
+<text x="1240" y="771" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="302" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The memory of the page</text>
+<path d="M100 820L1820 820" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="100" y="891" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="247" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Calls the myapp API</text>
+<text x="660" y="891" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="131" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The server</text>
+<text x="1240" y="891" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="154" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The browser</text>
+<path d="M100 940L1820 940" stroke="#cdd3db" stroke-width="2" fill="none"/>
+</svg>
