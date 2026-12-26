@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" style="max-width:100%;max-height:100vh;height:auto">
+<title>Two gcloud logins</title>
+<rect width="1920" height="1080" fill="#ffffff"/>
+<rect x="0" y="0" width="1920" height="80" fill="#eaeef3"/>
+<text x="48" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" fill="#1f2328" textLength="641" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Two logins, for two different users of Google Cloud</text>
+<text x="1431" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" fill="#575e68" textLength="441" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Spring Boot client for a JWT secured API</text>
+<text x="80" y="169" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#1f2328" textLength="117" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Login 1</text>
+<rect x="80" y="192" width="930" height="70" rx="12" fill="#262b34"/>
+<text x="110" y="238" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="32" fill="#f0f2f5" textLength="361" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$ gcloud auth login</text>
+<text x="80" y="312" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" fill="#575e68" textLength="135" lengthAdjust="spacingAndGlyphs" xml:space="preserve">What it saves</text>
+<rect x="81.5" y="325.5" width="477" height="141" rx="14.5" fill="#dae8fc" stroke="#5a82be" stroke-width="3"/>
+<text x="222" y="387" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#1f2328" textLength="196" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Saved for the</text>
+<text x="203.5" y="429" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#1f2328" textLength="233" lengthAdjust="spacingAndGlyphs" xml:space="preserve">gcloud tool only</text>
+<path d="M574 396L694 396" stroke="#1f2328" stroke-width="4" fill="none"/>
+<polygon points="710,396 688,385 688,407" fill="#1f2328"/>
+<text x="720" y="312" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" fill="#575e68" textLength="116" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Who uses it</text>
+<rect x="721.5" y="325.5" width="477" height="141" rx="14.5" fill="#dae8fc" stroke="#5a82be" stroke-width="3"/>
+<text x="846" y="408" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#1f2328" textLength="228" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The gcloud tool</text>
+<path d="M1214 396L1334 396" stroke="#1f2328" stroke-width="4" fill="none"/>
+<polygon points="1350,396 1328,385 1328,407" fill="#1f2328"/>
+<text x="1360" y="312" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" fill="#575e68" textLength="87" lengthAdjust="spacingAndGlyphs" xml:space="preserve">For what</text>
+<rect x="1361.5" y="325.5" width="477" height="141" rx="14.5" fill="#dae8fc" stroke="#5a82be" stroke-width="3"/>
+<text x="1454.5" y="387" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#1f2328" textLength="291" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Commands that you</text>
+<text x="1460.5" y="429" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#1f2328" textLength="279" lengthAdjust="spacingAndGlyphs" xml:space="preserve">type in the terminal</text>
+<text x="80" y="619" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#1f2328" textLength="121" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Login 2</text>
+<rect x="80" y="642" width="930" height="70" rx="12" fill="#262b34"/>
+<text x="110" y="688" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="32" fill="#f0f2f5" textLength="741" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$ gcloud auth application-default login</text>
+<text x="80" y="762" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" fill="#575e68" textLength="135" lengthAdjust="spacingAndGlyphs" xml:space="preserve">What it saves</text>
+<rect x="81.5" y="775.5" width="477" height="141" rx="14.5" fill="#d5e8d4" stroke="#649650" stroke-width="3"/>
+<text x="179.5" y="837" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#1f2328" textLength="281" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Application Default</text>
+<text x="186.5" y="879" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#1f2328" textLength="267" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Credentials (a file)</text>
+<path d="M574 846L694 846" stroke="#1f2328" stroke-width="4" fill="none"/>
+<polygon points="710,846 688,835 688,857" fill="#1f2328"/>
+<text x="720" y="762" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" fill="#575e68" textLength="116" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Who uses it</text>
+<rect x="721.5" y="775.5" width="477" height="141" rx="14.5" fill="#d5e8d4" stroke="#649650" stroke-width="3"/>
+<text x="802.5" y="858" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#1f2328" textLength="315" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Programs on this Mac</text>
+<path d="M1214 846L1334 846" stroke="#1f2328" stroke-width="4" fill="none"/>
+<polygon points="1350,846 1328,835 1328,857" fill="#1f2328"/>
+<text x="1360" y="762" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" fill="#575e68" textLength="87" lengthAdjust="spacingAndGlyphs" xml:space="preserve">For what</text>
+<rect x="1361.5" y="775.5" width="477" height="141" rx="14.5" fill="#d5e8d4" stroke="#649650" stroke-width="3"/>
+<text x="1437.5" y="837" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#1f2328" textLength="325" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Such as apiclient, with</text>
+<text x="1457" y="879" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#1f2328" textLength="286" lengthAdjust="spacingAndGlyphs" xml:space="preserve">the Google libraries</text>
+</svg>

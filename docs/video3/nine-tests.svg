@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" style="max-width:100%;max-height:100vh;height:auto">
+<title>The nine tests</title>
+<rect width="1920" height="1080" fill="#ffffff"/>
+<rect x="0" y="0" width="1920" height="80" fill="#eaeef3"/>
+<text x="48" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" fill="#1f2328" textLength="181" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The nine tests</text>
+<text x="1414" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" fill="#575e68" textLength="458" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Testing JWT authentication in Spring Boot</text>
+<text x="85" y="181.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="61" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Test</text>
+<text x="645" y="181.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="224" lengthAdjust="spacingAndGlyphs" xml:space="preserve">What is different</text>
+<text x="1285" y="181.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="86" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Result</text>
+<text x="1435" y="181.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="61" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Why</text>
+<path d="M85 216L1835 216" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="85" y="270.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="320" lengthAdjust="spacingAndGlyphs" xml:space="preserve">validTokenIsAccepted</text>
+<text x="645" y="272.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="329" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Nothing, everything is right</text>
+<text x="1285" y="272.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="51" lengthAdjust="spacingAndGlyphs" xml:space="preserve">200</text>
+<text x="1435" y="272.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="188" lengthAdjust="spacingAndGlyphs" xml:space="preserve">All checks pass</text>
+<path d="M85 307L1835 307" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="85" y="361.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="352" lengthAdjust="spacingAndGlyphs" xml:space="preserve">missingTokenIsRejected</text>
+<text x="645" y="363.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="112" lengthAdjust="spacingAndGlyphs" xml:space="preserve">No token</text>
+<text x="1285" y="363.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="48" lengthAdjust="spacingAndGlyphs" xml:space="preserve">401</text>
+<text x="1435" y="363.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="231" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Caller is not known</text>
+<path d="M85 398L1835 398" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="85" y="452.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="368" lengthAdjust="spacingAndGlyphs" xml:space="preserve">basicLoginNoLongerWorks</text>
+<text x="645" y="454.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="425" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Username and password, no token</text>
+<text x="1285" y="454.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="48" lengthAdjust="spacingAndGlyphs" xml:space="preserve">401</text>
+<text x="1435" y="454.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="282" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Basic login is not set up</text>
+<path d="M85 489L1835 489" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="85" y="543.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="352" lengthAdjust="spacingAndGlyphs" xml:space="preserve">expiredTokenIsRejected</text>
+<text x="645" y="545.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="272" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Expired 5 minutes ago</text>
+<text x="1285" y="545.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="48" lengthAdjust="spacingAndGlyphs" xml:space="preserve">401</text>
+<text x="1435" y="545.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="143" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Jwt expired</text>
+<path d="M85 580L1835 580" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="85" y="634.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="448" lengthAdjust="spacingAndGlyphs" xml:space="preserve">tokenForAnotherApiIsRejected</text>
+<text x="645" y="636.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="220" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Another audience</text>
+<text x="1285" y="636.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="48" lengthAdjust="spacingAndGlyphs" xml:space="preserve">401</text>
+<text x="1435" y="636.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="251" lengthAdjust="spacingAndGlyphs" xml:space="preserve">aud claim is not valid</text>
+<path d="M85 671L1835 671" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="85" y="725.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="512" lengthAdjust="spacingAndGlyphs" xml:space="preserve">tokenFromAnotherIssuerIsRejected</text>
+<text x="645" y="727.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="179" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Another issuer</text>
+<text x="1285" y="727.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="48" lengthAdjust="spacingAndGlyphs" xml:space="preserve">401</text>
+<text x="1435" y="727.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="235" lengthAdjust="spacingAndGlyphs" xml:space="preserve">iss claim is not valid</text>
+<path d="M85 762L1835 762" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="85" y="816.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="25" fill="#1f2328" textLength="525" lengthAdjust="spacingAndGlyphs" xml:space="preserve">tokenSignedWithAnotherKeyIsRejected</text>
+<text x="645" y="818.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="417" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Signed with a different private key</text>
+<text x="1285" y="818.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="48" lengthAdjust="spacingAndGlyphs" xml:space="preserve">401</text>
+<text x="1435" y="818.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="201" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Invalid signature</text>
+<path d="M85 853L1835 853" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="85" y="907" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="24" fill="#1f2328" textLength="518" lengthAdjust="spacingAndGlyphs" xml:space="preserve">invalidBodyWithValidTokenIsBadRequest</text>
+<text x="645" y="909.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="369" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Good token, bad request body</text>
+<text x="1285" y="909.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="52" lengthAdjust="spacingAndGlyphs" xml:space="preserve">400</text>
+<text x="1435" y="909.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="208" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Name is required</text>
+<path d="M85 944L1835 944" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="85" y="998.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="272" lengthAdjust="spacingAndGlyphs" xml:space="preserve">apiDocsStayPublic</text>
+<text x="645" y="1000.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="262" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Public page, no token</text>
+<text x="1285" y="1000.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="51" lengthAdjust="spacingAndGlyphs" xml:space="preserve">200</text>
+<text x="1435" y="1000.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="219" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Open to everyone</text>
+<path d="M85 1035L1835 1035" stroke="#cdd3db" stroke-width="2" fill="none"/>
+</svg>

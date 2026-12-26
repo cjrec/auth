@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" style="max-width:100%;max-height:100vh;height:auto">
+<title>The redirect to Auth0</title>
+<rect width="1920" height="1080" fill="#ffffff"/>
+<rect x="0" y="0" width="1920" height="80" fill="#eaeef3"/>
+<text x="48" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" fill="#1f2328" textLength="972" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The redirect goes to  https://dev-ucswg7inuq72bqai.us.auth0.com/authorize</text>
+<text x="1563" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" fill="#575e68" textLength="309" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Spring Boot login with Auth0</text>
+<text x="90" y="195.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="141" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Parameter</text>
+<text x="420" y="195.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="77" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Value</text>
+<text x="1350" y="195.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="278" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Where it comes from</text>
+<path d="M90 241L1830 241" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="90" y="306.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="208" lengthAdjust="spacingAndGlyphs" xml:space="preserve">response_type</text>
+<text x="420" y="306.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="64" lengthAdjust="spacingAndGlyphs" xml:space="preserve">code</text>
+<text x="1350" y="308.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="326" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Spring: please send a code</text>
+<path d="M90 354L1830 354" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="90" y="419.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="144" lengthAdjust="spacingAndGlyphs" xml:space="preserve">client_id</text>
+<text x="420" y="419.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="512" lengthAdjust="spacingAndGlyphs" xml:space="preserve">FpKJibuj4xtnp3hM8i0l2yGUW9QQdjGZ</text>
+<text x="1350" y="421.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="199" lengthAdjust="spacingAndGlyphs" xml:space="preserve">application.yaml</text>
+<path d="M90 467L1830 467" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="90" y="532.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="80" lengthAdjust="spacingAndGlyphs" xml:space="preserve">scope</text>
+<text x="420" y="532.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="320" lengthAdjust="spacingAndGlyphs" xml:space="preserve">openid profile email</text>
+<text x="1350" y="534.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="199" lengthAdjust="spacingAndGlyphs" xml:space="preserve">application.yaml</text>
+<path d="M90 580L1830 580" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="90" y="645.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="192" lengthAdjust="spacingAndGlyphs" xml:space="preserve">redirect_uri</text>
+<text x="420" y="645.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="720" lengthAdjust="spacingAndGlyphs" xml:space="preserve">http://localhost:6002/login/oauth2/code/auth0</text>
+<text x="1350" y="647.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="214" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The callback URL</text>
+<path d="M90 693L1830 693" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="90" y="758.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="128" lengthAdjust="spacingAndGlyphs" xml:space="preserve">audience</text>
+<text x="420" y="758.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="272" lengthAdjust="spacingAndGlyphs" xml:space="preserve">https://myapp-api</text>
+<text x="1350" y="760.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="281" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Our bean loginRequest</text>
+<path d="M90 806L1830 806" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="90" y="871.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="192" lengthAdjust="spacingAndGlyphs" xml:space="preserve">state, nonce</text>
+<text x="420" y="871.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="240" lengthAdjust="spacingAndGlyphs" xml:space="preserve">(random values)</text>
+<text x="1350" y="873.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="218" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Spring: next video</text>
+<path d="M90 919L1830 919" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="90" y="984.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="224" lengthAdjust="spacingAndGlyphs" xml:space="preserve">code_challenge</text>
+<text x="420" y="984.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="624" lengthAdjust="spacingAndGlyphs" xml:space="preserve">(made from a random value, method S256)</text>
+<text x="1350" y="986.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="341" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Spring, for PKCE: next video</text>
+<path d="M90 1032L1830 1032" stroke="#cdd3db" stroke-width="2" fill="none"/>
+</svg>

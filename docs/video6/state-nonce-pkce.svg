@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" style="max-width:100%;max-height:100vh;height:auto">
+<title>Three values, three checks</title>
+<rect width="1920" height="1080" fill="#ffffff"/>
+<rect x="0" y="0" width="1920" height="80" fill="#eaeef3"/>
+<text x="48" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" fill="#1f2328" textLength="343" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Three values, three checks</text>
+<text x="1415" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" fill="#575e68" textLength="457" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The login in the browser&#x27;s developer tools</text>
+<text x="290" y="411" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="255" lengthAdjust="spacingAndGlyphs" xml:space="preserve">What it makes sure</text>
+<text x="1010" y="411" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="195" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Who creates it</text>
+<text x="1290" y="411" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="188" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Who checks it</text>
+<path d="M110 460L1810 460" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="110" y="531" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="63" lengthAdjust="spacingAndGlyphs" xml:space="preserve">state</text>
+<text x="290" y="531" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="436" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The callback belongs to this session</text>
+<text x="1010" y="531" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="99" lengthAdjust="spacingAndGlyphs" xml:space="preserve">webapp</text>
+<text x="1290" y="531" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="223" lengthAdjust="spacingAndGlyphs" xml:space="preserve">webapp, first of all</text>
+<path d="M110 580L1810 580" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="110" y="651" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="77" lengthAdjust="spacingAndGlyphs" xml:space="preserve">nonce</text>
+<text x="290" y="651" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="405" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The ID token belongs to this login</text>
+<text x="1010" y="651" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="99" lengthAdjust="spacingAndGlyphs" xml:space="preserve">webapp</text>
+<text x="1290" y="651" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="288" lengthAdjust="spacingAndGlyphs" xml:space="preserve">webapp, in the ID token</text>
+<path d="M110 700L1810 700" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="110" y="771" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="70" lengthAdjust="spacingAndGlyphs" xml:space="preserve">PKCE</text>
+<text x="290" y="771" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="604" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The code is used by the one who started the login</text>
+<text x="1010" y="771" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="99" lengthAdjust="spacingAndGlyphs" xml:space="preserve">webapp</text>
+<text x="1290" y="771" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Auth0, before it sends tokens</text>
+<path d="M110 820L1810 820" stroke="#cdd3db" stroke-width="2" fill="none"/>
+</svg>

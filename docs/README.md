@@ -1,0 +1,56 @@
+# Diagrams
+
+The diagrams from the videos. Open one next to the video, and follow the step numbers.
+The time shows where the diagram first appears. Video 1 has no diagrams.
+
+## Video 2: Secure an API with JWT and Auth0
+
+| Diagram | What it shows | Time |
+|---|---|---|
+| [Client credentials flow](video2/client-credentials-flow.png) | How an application gets a token from Auth0 and calls `myapp`, in 9 steps ([draw.io file](video2/client-credentials-flow.drawio)) | 0:42 |
+
+## Video 3: Test JWT authentication
+
+| Diagram | What it shows | Time |
+|---|---|---|
+| [The test is its own small Auth0](video3/test-flow.svg) | How the test makes, signs and sends its own tokens, in 8 steps | 0:41 |
+| [One key pair, two jobs](video3/key-pair.svg) | Who has the private key, and who gets the public key | 4:43 |
+| [The order](video3/order-of-events.svg) | What happens first when the tests start | 8:20 |
+| [What myapp checks in the token](video3/token-checks.svg) | Each part of the token, and what it is compared with | 10:38 |
+| [The nine tests](video3/nine-tests.svg) | What is different in each test, and the expected result | 15:23 |
+
+## Video 4: Call the API from another application
+
+| Diagram | What it shows | Time |
+|---|---|---|
+| [What we are building](video4/overview.svg) | `apiclient`, Secret Manager, Auth0 and `myapp` | 0:24 |
+| [Two gcloud logins](video4/two-gcloud-logins.svg) | What each login saves, and who uses it | 5:23 |
+| [What happens at startup](video4/secret-at-startup.svg) | How the client secret gets from Secret Manager into the application | 12:40 |
+| [From a Java method to an HTTP request](video4/java-method-to-http.svg) | What each part of `AgeApi` becomes in the call | 14:59 |
+| [The classes, in plain words](video4/classes.svg) | The Spring classes that get, keep and send the token | 16:53 |
+| [One complete call](video4/one-complete-call.svg) | The first call, in 10 steps. Later calls skip steps 6 and 7, because the token is saved | 20:42 |
+
+## Video 5: Log users in with Auth0
+
+| Diagram | What it shows | Time |
+|---|---|---|
+| [What we are building](video5/overview.svg) | The browser, `webapp`, Auth0 and `myapp` | 0:24 |
+| [Login with the authorization code flow](video5/login-flow.svg) | The whole login, in 12 steps. Video 6 uses it too | 10:33 |
+| [Through the browser, or direct](video5/login-flow-two-ways.svg) | The same 12 steps. The colours show what passes through the browser | 12:23 |
+| [Video 4 and video 5](video5/two-flows.svg) | Client credentials and authorization code, side by side | 14:13 |
+| [Two tokens, two different jobs](video5/id-token-and-access-token.svg) | What each token is for, and who checks it | 14:31 |
+| [Who has what?](video5/who-has-what.svg) | What is in the browser, and what stays on the server | 15:55 |
+| [The redirect to Auth0](video5/authorize-parameters.svg) | Every parameter, and where it comes from | 25:23 |
+| [Logout](video5/logout.svg) | How both sessions end, in 7 steps | 26:53 |
+| [Two tokens, each with its own audience](video5/two-tokens-two-audiences.svg) | The way of both tokens, in 5 steps | 27:51 |
+
+## Video 6: The login in the browser's developer tools
+
+| Diagram | What it shows | Time |
+|---|---|---|
+| [Login with the authorization code flow](video5/login-flow.svg) | The whole login, in 12 steps. The same diagram as in video 5 | 0:00 |
+| [An attack that state stops](video6/state-attack.svg) | What an attacker tries, and where `webapp` refuses | 9:49 |
+| [What happens with the nonce](video6/nonce.svg) | From the random value to the check, in 5 steps | 11:36 |
+| [What happens with PKCE](video6/pkce.svg) | From the `code_verifier` to the tokens, in 7 steps | 13:01 |
+| [A stolen code, without the right code_verifier](video6/stolen-code.svg) | Why PKCE helps, although there is a client secret | 13:54 |
+| [Three values, three checks](video6/state-nonce-pkce.svg) | What each value makes sure, who creates it, and who checks it | 21:04 |
