@@ -25,6 +25,8 @@ public class SecurityConfig {
                         ).permitAll()
                         .anyRequest().authenticated()
                 )
+                // uses the CORS setting in WebConfig, before the token is checked
+                .cors(Customizer.withDefaults())
                 // adds a BearerTokenAuthenticationFilter: reads the JWT from the Authorization header and checks
                 // its signature, issuer, expiry and audience, using the settings in application.yaml
                 .oauth2ResourceServer(oauth2 -> oauth2.jwt(Customizer.withDefaults()))

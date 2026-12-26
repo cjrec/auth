@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>spaapp</title>
+</head>
+<body>
+    <div id="home" hidden>
+        <h1>Welcome to spaapp</h1>
+        <button id="login">Login</button>
+    </div>
+
+    <div id="age" hidden>
+        <h1>Hello, <span id="name"></span></h1>
+
+        <form id="ageForm">
+            <label>Date of birth (yyyy-MM-dd) <input id="dob" required></label>
+            <button>Get my age</button>
+        </form>
+
+        <button id="logout">Logout</button>
+    </div>
+
+    <p id="message"></p>
+
+    <!-- Auth0's library: does the login with PKCE and keeps the tokens in memory -->
+    <script src="https://cdn.auth0.com/js/auth0-spa-js/2.32/auth0-spa-js.production.js"></script>
+
+    <script type="module">
+        const address = "http://localhost:6003"; // must match the URLs in Auth0
+
+        // Java's web server prints http://127.0.0.1:6003, but the login only works on localhost
+        if (location.origin !== address) {
+            location.replace(address);
+        }
+
+        const message = document.getElementById("message");
+
+        const auth0Client = await auth0.createAuth0Client({
+            domain: "dev-ucswg7inuq72bqai.us.auth0.com",
+            clientId: "G2lhTjZpgtBGGafJyKNLfjWApqXrMgHB",
+            authorizationParams: {
+                redirect_uri: address,
+                audience: "https://myapp-api" // must match "audiences" in myapp
+            }
+        });
+
+        // Auth0 sends the user back here with a code or an error in the address
+        const parameters = new URLSearchParams(location.search);
+        if (parameters.has("state")) {
+            try {
+                await auth0Client.handleRedirectCallback(); // exchanges the code for tokens
+            } catch (error) {
+                message.textContent = "Login failed: " + error.message;
+            }
+            history.replaceState(null, "", "/"); // removes the code from the address
+        }
+
+        const user = await auth0Client.getUser();
+        if (user) {
+            document.getElementById("name").textContent = user.nickname;
+            document.getElementById("age").hidden = false;
+        } else {
+            document.getElementById("home").hidden = false;
+        }
+
+        document.getElementById("login").addEventListener("click", () => auth0Client.loginWithRedirect());
+
+        document.getElementById("logout").addEventListener("click", () =>
+            auth0Client.logout({ logoutParams: { returnTo: address } }));
+
+        document.getElementById("ageForm").addEventListener("submit", async (event) => {
+            event.preventDefault(); // stay on this page
+            const dob = document.getElementById("dob").value.trim();
+            try {
+                message.textContent = await getAge(dob);
+            } catch (error) {
+                message.textContent = "Call to myapp failed: " + error.message;
+            }
+        });
+
+        async function getAge(dob) {
+            const accessToken = await auth0Client.getTokenSilently();
+            const response = await fetch("http://localhost:6001/api/v1/age", {
+                method: "POST",
+                headers: {
+                    "Authorization": "Bearer " + accessToken,
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({ name: user.nickname, dob: dob })
+            });
+            if (response.status === 400) {
+                return "Not a valid date: " + dob;
+            }
+            if (!response.ok) {
+                throw new Error("status " + response.status);
+            }
+            const result = await response.json();
+            return "You are " + result.age + " years old";
+        }
+    </script>
+</body>
+</html>

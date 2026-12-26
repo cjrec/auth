@@ -12,3 +12,7 @@ spring:
           issuer-uri: https://dev-ucswg7inuq72bqai.us.auth0.com/
           # Who the tokens are for: the Identifier of the myapp API in Auth0
           audiences: https://myapp-api
+
+cors:
+  # The address of spaapp: browsers let its page call this API
+  allowed-origin: http://localhost:6003
