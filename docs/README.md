@@ -77,3 +77,12 @@ The time shows where the diagram first appears. Video 1 has no diagrams.
 | [What happens after a reload](video8/after-a-reload.svg?raw=true) | The hidden request to Auth0, in 5 steps | 8:18 |
 | [Where is what?](video8/where-is-what.svg?raw=true) | What each storage of the browser holds: during the login, after it, and after a reload | 8:00 |
 | [What does the browser see?](video8/webapp-and-spaapp.svg?raw=true) | `webapp` in video 6 and `spaapp` in video 8, side by side | 10:00 |
+
+## Video 9: Continue with Google
+
+| Diagram | What it shows | Time |
+|---|---|---|
+| [Continue with Google: two authorization code flows](video9/login-flow.svg?raw=true) | The whole login, in 13 steps. Blue is OIDC between `webapp` and Auth0, and green is OAuth2 between Auth0 and Google | 2:51 |
+| [Two pairs of client ID and client secret](video9/two-pairs.svg?raw=true) | Which pair belongs to which flow, with its redirect URI, and where the secret is stored | 7:18 |
+| [What the myapp API sees](video9/access-token.svg?raw=true) | The issuer, the audience and the subject after a login with Google | 9:52 |
+| [Auth0 in between, or Google directly?](video9/with-and-without-auth0.svg?raw=true) | Which tokens each application gets in both cases | 12:44 |

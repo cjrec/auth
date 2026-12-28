@@ -1,0 +1,32 @@
+HOW TO RUN SPAAPP
+
+Quick run,use :
+
+java -m jdk.httpserver -p 6003
+
+=================
+NOTES:
+
+spaapp is one file, index.html. There is nothing to build, it only needs a web server.
+
+1. Start myapp, the API (port 6001). Open a terminal in the auth folder:
+
+   cd myapp
+   ./gradlew bootRun
+
+2. Start spaapp (port 6003). Open a second terminal in the auth folder:
+
+   cd spaapp
+   java -m jdk.httpserver -p 6003
+
+   This is the small web server that comes with Java (18 or later).
+
+3. Open this address in the browser, and log in with a user from Auth0:
+
+   http://localhost:6003
+
+   Java prints http://127.0.0.1:6003, but use localhost,
+   because that is the address registered in Auth0.
+
+TO STOP: press Ctrl+C in both terminals.
+If a port is already in use, this shows which program uses it: lsof -i :6003

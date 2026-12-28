@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" style="max-width:100%;max-height:100vh;height:auto">
+<title>Two pairs of client ID and client secret</title>
+<rect width="1920" height="1080" fill="#ffffff"/>
+<rect x="0" y="0" width="1920" height="80" fill="#eaeef3"/>
+<text x="48" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" fill="#1f2328" textLength="704" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Two registrations, two pairs of client ID and client secret</text>
+<text x="1636" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" fill="#575e68" textLength="236" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Continue with Google</text>
+<text x="440" y="291" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="186" lengthAdjust="spacingAndGlyphs" xml:space="preserve">webapp&#x27;s pair</text>
+<text x="1140" y="291" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="162" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Auth0&#x27;s pair</text>
+<path d="M80 340L1840 340" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="80" y="411" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="163" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Registered at</text>
+<text x="440" y="411" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="78" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Auth0</text>
+<text x="1140" y="411" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="166" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Google Cloud</text>
+<path d="M80 460L1840 460" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="80" y="531" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="145" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The client is</text>
+<text x="440" y="531" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="99" lengthAdjust="spacingAndGlyphs" xml:space="preserve">webapp</text>
+<text x="1140" y="531" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="78" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Auth0</text>
+<path d="M80 580L1840 580" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="80" y="651" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="103" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Protocol</text>
+<text x="440" y="651" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="366" lengthAdjust="spacingAndGlyphs" xml:space="preserve">OIDC, authorization code flow</text>
+<text x="1140" y="651" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="397" lengthAdjust="spacingAndGlyphs" xml:space="preserve">OAuth2, authorization code flow</text>
+<path d="M80 700L1840 700" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="80" y="771" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="153" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Redirect URI</text>
+<text x="440" y="771" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="500" lengthAdjust="spacingAndGlyphs" xml:space="preserve">localhost:6002/login/oauth2/code/auth0</text>
+<text x="1140" y="771" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="381" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Auth0 domain + /login/callback</text>
+<path d="M80 820L1840 820" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="80" y="891" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="218" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Secret is stored in</text>
+<text x="440" y="891" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="292" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Google Secret Manager</text>
+<text x="1140" y="891" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="494" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The google-oauth2 connection in Auth0</text>
+<path d="M80 940L1840 940" stroke="#cdd3db" stroke-width="2" fill="none"/>
+</svg>

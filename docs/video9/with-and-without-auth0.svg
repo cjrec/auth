@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" style="max-width:100%;max-height:100vh;height:auto">
+<title>Auth0 in between, or Google directly?</title>
+<rect width="1920" height="1080" fill="#ffffff"/>
+<rect x="0" y="0" width="1920" height="80" fill="#eaeef3"/>
+<text x="48" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" fill="#1f2328" textLength="478" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Auth0 in between, or Google directly?</text>
+<text x="1636" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" fill="#575e68" textLength="236" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Continue with Google</text>
+<rect x="51" y="119" width="1818" height="452" rx="17" fill="#f7f9fb" stroke="#cdd3db" stroke-width="2"/>
+<text x="90" y="174.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#1f2328" textLength="361" lengthAdjust="spacingAndGlyphs" xml:space="preserve">With Auth0 in between</text>
+<rect x="91.5" y="281.5" width="267" height="127" rx="12.5" fill="#d5e8d4" stroke="#649650" stroke-width="3"/>
+<text x="172" y="338" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#1f2328" textLength="106" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Google</text>
+<text x="146.5" y="381" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" fill="#1f2328" textLength="157" lengthAdjust="spacingAndGlyphs" xml:space="preserve">checks the user</text>
+<path d="M368 345L554 345" stroke="#1f2328" stroke-width="5" fill="none"/>
+<polygon points="572,345 548,333 548,357" fill="#1f2328"/>
+<text x="376.5" y="275" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#1f2328" textLength="187" lengthAdjust="spacingAndGlyphs" xml:space="preserve">name and email</text>
+<rect x="581.5" y="281.5" width="267" height="127" rx="12.5" fill="#dae8fc" stroke="#5a82be" stroke-width="3"/>
+<text x="669.5" y="338" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#1f2328" textLength="91" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Auth0</text>
+<text x="628.5" y="381" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" fill="#1f2328" textLength="173" lengthAdjust="spacingAndGlyphs" xml:space="preserve">issues the tokens</text>
+<path d="M858 345L1044 345" stroke="#1f2328" stroke-width="5" fill="none"/>
+<polygon points="1062,345 1038,333 1038,357" fill="#1f2328"/>
+<text x="910" y="275" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#1f2328" textLength="100" lengthAdjust="spacingAndGlyphs" xml:space="preserve">ID token</text>
+<text x="880" y="307" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#1f2328" textLength="160" lengthAdjust="spacingAndGlyphs" xml:space="preserve">access token</text>
+<rect x="1071.5" y="281.5" width="267" height="127" rx="12.5" fill="#ffe6cc" stroke="#cd8c00" stroke-width="3"/>
+<text x="1146" y="338" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#1f2328" textLength="118" lengthAdjust="spacingAndGlyphs" xml:space="preserve">webapp</text>
+<text x="1120.5" y="381" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" fill="#1f2328" textLength="169" lengthAdjust="spacingAndGlyphs" xml:space="preserve">gets both tokens</text>
+<path d="M1348 345L1534 345" stroke="#1f2328" stroke-width="5" fill="none"/>
+<polygon points="1552,345 1528,333 1528,357" fill="#1f2328"/>
+<text x="1370" y="275" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#1f2328" textLength="160" lengthAdjust="spacingAndGlyphs" xml:space="preserve">access token</text>
+<text x="1365.5" y="307" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#1f2328" textLength="169" lengthAdjust="spacingAndGlyphs" xml:space="preserve">for myapp-api</text>
+<rect x="1561.5" y="281.5" width="267" height="127" rx="12.5" fill="#e1d5e7" stroke="#8c69a0" stroke-width="3"/>
+<text x="1617" y="338" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#1f2328" textLength="156" lengthAdjust="spacingAndGlyphs" xml:space="preserve">myapp API</text>
+<text x="1633" y="381" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" fill="#1f2328" textLength="124" lengthAdjust="spacingAndGlyphs" xml:space="preserve">trusts Auth0</text>
+<text x="90" y="519" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#117a37" textLength="1236" lengthAdjust="spacingAndGlyphs" xml:space="preserve">One trusted issuer. A new identity provider is a setting in Auth0, and our code stays the same.</text>
+<rect x="51" y="589" width="1818" height="452" rx="17" fill="#f7f9fb" stroke="#cdd3db" stroke-width="2"/>
+<text x="90" y="644.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#1f2328" textLength="323" lengthAdjust="spacingAndGlyphs" xml:space="preserve">With Google directly</text>
+<rect x="91.5" y="751.5" width="267" height="127" rx="12.5" fill="#d5e8d4" stroke="#649650" stroke-width="3"/>
+<text x="172" y="808" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#1f2328" textLength="106" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Google</text>
+<text x="138.5" y="851" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" fill="#1f2328" textLength="173" lengthAdjust="spacingAndGlyphs" xml:space="preserve">issues the tokens</text>
+<path d="M368 815L799 815" stroke="#1f2328" stroke-width="5" fill="none"/>
+<polygon points="817,815 793,803 793,827" fill="#1f2328"/>
+<text x="472" y="745" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#1f2328" textLength="241" lengthAdjust="spacingAndGlyphs" xml:space="preserve">ID token for webapp</text>
+<text x="407" y="777" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#1f2328" textLength="371" lengthAdjust="spacingAndGlyphs" xml:space="preserve">access token for Google&#x27;s APIs</text>
+<rect x="826.5" y="751.5" width="267" height="127" rx="12.5" fill="#ffe6cc" stroke="#cd8c00" stroke-width="3"/>
+<text x="901" y="808" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#1f2328" textLength="118" lengthAdjust="spacingAndGlyphs" xml:space="preserve">webapp</text>
+<text x="875.5" y="851" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" fill="#1f2328" textLength="169" lengthAdjust="spacingAndGlyphs" xml:space="preserve">gets both tokens</text>
+<path d="M1103 815L1534 815" stroke="#be1e2d" stroke-width="5" fill="none"/>
+<polygon points="1552,815 1528,803 1528,827" fill="#be1e2d"/>
+<text x="1255.5" y="745" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#be1e2d" textLength="144" lengthAdjust="spacingAndGlyphs" xml:space="preserve">no token for</text>
+<text x="1241" y="777" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#be1e2d" textLength="173" lengthAdjust="spacingAndGlyphs" xml:space="preserve">the myapp API</text>
+<path d="M1305.5 837L1349.5 793M1305.5 793L1349.5 837" stroke="#be1e2d" stroke-width="9" fill="none"/>
+<rect x="1561.5" y="751.5" width="267" height="127" rx="12.5" fill="#e1d5e7" stroke="#8c69a0" stroke-width="3"/>
+<text x="1617" y="808" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#1f2328" textLength="156" lengthAdjust="spacingAndGlyphs" xml:space="preserve">myapp API</text>
+<text x="1633" y="851" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" fill="#1f2328" textLength="124" lengthAdjust="spacingAndGlyphs" xml:space="preserve">trusts Auth0</text>
+<text x="90" y="989" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#be1e2d" textLength="1177" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The login works, but no token is meant for myapp. We would have to solve that ourselves.</text>
+</svg>
