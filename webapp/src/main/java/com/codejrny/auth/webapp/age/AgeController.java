@@ -9,6 +9,7 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
+import org.springframework.web.client.HttpClientErrorException;
 import org.springframework.web.client.RestClientException;
 
 import java.time.LocalDate;
@@ -40,6 +41,8 @@ public class AgeController {
             model.addAttribute("age", response.age());
         } catch (DateTimeParseException ex) {
             model.addAttribute("error", "Not a valid date: " + dob);
+        } catch (HttpClientErrorException.Forbidden ex) {
+            model.addAttribute("error", "You do not have permission to read the age (403 Forbidden).");
         } catch (RestClientException ex) {
             model.addAttribute("error", "Call to myapp failed: " + ex.getMessage());
         }

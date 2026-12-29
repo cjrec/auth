@@ -2,6 +2,7 @@ package com.codejrny.auth.webapp;
 
 import com.sun.net.httpserver.HttpServer;
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
@@ -45,6 +46,8 @@ class WebappTests {
     private static final HttpServer SERVER = startServer();
     private static final String SERVER_URL = "http://localhost:" + SERVER.getAddress().getPort();
 
+    private static volatile int ageStatus;
+
     @Autowired
     private MockMvc mvc;
 
@@ -60,6 +63,12 @@ class WebappTests {
     @AfterAll
     static void stopServer() {
         SERVER.stop(0);
+    }
+
+    @BeforeEach
+    void resetServer() {
+        AUTHORIZATION_HEADERS.clear();
+        ageStatus = 200;
     }
 
     @Test
@@ -100,6 +109,15 @@ class WebappTests {
                 .andExpect(content().string(containsString("<span>26</span> years old")));
 
         assertThat(AUTHORIZATION_HEADERS).containsExactly("Bearer access-token");
+    }
+
+    @Test
+    void missingPermissionShowsAMessage() throws Exception {
+        ageStatus = 403;
+
+        mvc.perform(post("/age").param("dob", "2000-01-01").with(sam()).with(csrf()))
+                .andExpect(status().isOk())
+                .andExpect(content().string(containsString("You do not have permission to read the age (403 Forbidden).")));
     }
 
     @Test
@@ -152,7 +170,7 @@ class WebappTests {
                 AUTHORIZATION_HEADERS.add(exchange.getRequestHeaders().getFirst("Authorization"));
             }
             exchange.getResponseHeaders().add("Content-Type", "application/json");
-            exchange.sendResponseHeaders(200, body.length);
+            exchange.sendResponseHeaders(path.startsWith("/api") ? ageStatus : 200, body.length);
             exchange.getResponseBody().write(body);
             exchange.close();
         });

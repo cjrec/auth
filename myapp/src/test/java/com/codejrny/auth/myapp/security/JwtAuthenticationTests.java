@@ -28,6 +28,7 @@ import java.net.InetSocketAddress;
 import java.nio.charset.StandardCharsets;
 import java.time.Instant;
 import java.util.Date;
+import java.util.List;
 
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
@@ -66,6 +67,16 @@ class JwtAuthenticationTests {
         callAge(token(KEY, ISSUER, AUDIENCE, 300))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.name").value("Sam"));
+    }
+
+    @Test
+    void tokenWithoutPermissionIsForbidden() throws Exception {
+        callAge(token(KEY, ISSUER, AUDIENCE, 300, List.of())).andExpect(status().isForbidden());
+    }
+
+    @Test
+    void tokenWithAnotherPermissionIsForbidden() throws Exception {
+        callAge(token(KEY, ISSUER, AUDIENCE, 300, List.of("write:age"))).andExpect(status().isForbidden());
     }
 
     @Test
@@ -122,10 +133,16 @@ class JwtAuthenticationTests {
     }
 
     private static String token(RSAKey key, String issuer, String audience, long secondsToLive) throws JOSEException {
+        return token(key, issuer, audience, secondsToLive, List.of("read:age"));
+    }
+
+    private static String token(RSAKey key, String issuer, String audience, long secondsToLive,
+                                List<String> permissions) throws JOSEException {
         JWTClaimsSet claims = new JWTClaimsSet.Builder()
                 .subject("test-client")
                 .issuer(issuer)
                 .audience(audience)
+                .claim("permissions", permissions)
                 .issueTime(Date.from(Instant.now().minusSeconds(600)))
                 .expirationTime(Date.from(Instant.now().plusSeconds(secondsToLive)))
                 .build();

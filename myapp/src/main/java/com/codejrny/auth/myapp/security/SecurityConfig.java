@@ -23,6 +23,7 @@ public class SecurityConfig {
                                 "/swagger-ui/**",
                                 "/v3/api-docs/**"
                         ).permitAll()
+                        .requestMatchers("/api/v1/age").hasAuthority("read:age")
                         .anyRequest().authenticated()
                 )
                 // uses the CORS setting in WebConfig, before the token is checked
