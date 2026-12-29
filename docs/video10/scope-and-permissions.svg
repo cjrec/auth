@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" style="max-width:100%;max-height:100vh;height:auto">
+<title>Two claims: scope and permissions</title>
+<rect width="1920" height="1080" fill="#ffffff"/>
+<rect x="0" y="0" width="1920" height="80" fill="#eaeef3"/>
+<text x="48" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" fill="#1f2328" textLength="696" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Two claims in the access token: scope and permissions</text>
+<text x="1617" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" fill="#575e68" textLength="255" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Permissions with RBAC</text>
+<text x="480" y="351" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="82" lengthAdjust="spacingAndGlyphs" xml:space="preserve">scope</text>
+<text x="1160" y="351" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="161" lengthAdjust="spacingAndGlyphs" xml:space="preserve">permissions</text>
+<path d="M80 400L1840 400" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="80" y="471" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="107" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Meaning</text>
+<text x="480" y="471" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="357" lengthAdjust="spacingAndGlyphs" xml:space="preserve">What the application asks for</text>
+<text x="1160" y="471" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="271" lengthAdjust="spacingAndGlyphs" xml:space="preserve">What the user may do</text>
+<path d="M80 520L1840 520" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="80" y="591" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="114" lengthAdjust="spacingAndGlyphs" xml:space="preserve">RBAC off</text>
+<text x="480" y="591" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="515" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Not compared with the user&#x27;s permissions</text>
+<text x="1160" y="591" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="294" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The claim does not exist</text>
+<path d="M80 640L1840 640" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="80" y="711" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="351" lengthAdjust="spacingAndGlyphs" xml:space="preserve">RBAC on, with both switches</text>
+<text x="480" y="711" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="500" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Requested, and also assigned to the user</text>
+<text x="1160" y="711" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="460" lengthAdjust="spacingAndGlyphs" xml:space="preserve">All permissions of the user for this API</text>
+<path d="M80 760L1840 760" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="80" y="831" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="284" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Spring Security reads it</text>
+<text x="480" y="831" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="295" lengthAdjust="spacingAndGlyphs" xml:space="preserve">By default, as SCOPE_...</text>
+<text x="1160" y="831" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="450" lengthAdjust="spacingAndGlyphs" xml:space="preserve">With our two lines in application.yaml</text>
+<path d="M80 880L1840 880" stroke="#cdd3db" stroke-width="2" fill="none"/>
+</svg>

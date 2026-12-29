@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" style="max-width:100%;max-height:100vh;height:auto">
+<title>One rule in the API, for every client</title>
+<rect width="1920" height="1080" fill="#ffffff"/>
+<rect x="0" y="0" width="1920" height="80" fill="#eaeef3"/>
+<text x="48" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" fill="#1f2328" textLength="434" lengthAdjust="spacingAndGlyphs" xml:space="preserve">One rule in the API, for every client</text>
+<text x="1617" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" fill="#575e68" textLength="255" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Permissions with RBAC</text>
+<text x="95" y="411" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="151" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Application</text>
+<text x="345" y="411" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="168" lengthAdjust="spacingAndGlyphs" xml:space="preserve">OAuth2 flow</text>
+<text x="905" y="411" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="288" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Who needs read:age?</text>
+<text x="1265" y="411" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="223" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Where in Auth0?</text>
+<path d="M95 460L1825 460" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="95" y="529" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="96" lengthAdjust="spacingAndGlyphs" xml:space="preserve">webapp</text>
+<text x="345" y="531" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="290" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Authorization code flow</text>
+<text x="905" y="531" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="108" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The user</text>
+<text x="1265" y="531" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="199" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Role age-reader</text>
+<path d="M95 580L1825 580" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="95" y="649" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="96" lengthAdjust="spacingAndGlyphs" xml:space="preserve">spaapp</text>
+<text x="345" y="651" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="424" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Authorization code flow with PKCE</text>
+<text x="905" y="651" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="108" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The user</text>
+<text x="1265" y="651" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="199" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Role age-reader</text>
+<path d="M95 700L1825 700" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="95" y="769" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="144" lengthAdjust="spacingAndGlyphs" xml:space="preserve">apiclient</text>
+<text x="345" y="771" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="375" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Client credentials flow, no user</text>
+<text x="905" y="771" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="188" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The application</text>
+<text x="1265" y="771" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="435" lengthAdjust="spacingAndGlyphs" xml:space="preserve">APIs &gt; myapp &gt; Application Access</text>
+<path d="M95 820L1825 820" stroke="#cdd3db" stroke-width="2" fill="none"/>
+</svg>

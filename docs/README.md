@@ -86,3 +86,12 @@ The time shows where the diagram first appears. Video 1 has no diagrams.
 | [Two pairs of client ID and client secret](video9/two-pairs.svg?raw=true) | Which pair belongs to which flow, with its redirect URI, and where the secret is stored | 7:18 |
 | [What the myapp API sees](video9/access-token.svg?raw=true) | The issuer, the audience and the subject after a login with Google | 9:52 |
 | [Auth0 in between, or Google directly?](video9/with-and-without-auth0.svg?raw=true) | Which tokens each application gets in both cases | 12:44 |
+
+## Video 10: Permissions with RBAC
+
+| Diagram | What it shows | Time |
+|---|---|---|
+| [401 and 403: two checks before the controller](video10/two-checks.svg?raw=true) | Authentication and authorization of one request in `myapp`, in 7 steps | 0:48 |
+| [Two claims: scope and permissions](video10/scope-and-permissions.svg?raw=true) | What each claim means, with and without RBAC in Auth0 | 5:17 |
+| [From the user to the authority](video10/user-to-authority.svg?raw=true) | User, role, permission, claim, and the authority in Spring Security, in 5 steps | 6:28 |
+| [One rule in the API, for every client](video10/every-client.svg?raw=true) | `webapp`, `spaapp` and `apiclient`: the OAuth2 flow, and who needs the permission | 7:37 |

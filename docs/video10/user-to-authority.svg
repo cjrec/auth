@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" style="max-width:100%;max-height:100vh;height:auto">
+<title>From the user to the authority</title>
+<rect width="1920" height="1080" fill="#ffffff"/>
+<rect x="0" y="0" width="1920" height="80" fill="#eaeef3"/>
+<text x="48" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" fill="#1f2328" textLength="379" lengthAdjust="spacingAndGlyphs" xml:space="preserve">From the user to the authority</text>
+<text x="1617" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" fill="#575e68" textLength="255" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Permissions with RBAC</text>
+<rect x="51" y="106" width="1818" height="268" rx="17" fill="#f7f9fb" stroke="#cdd3db" stroke-width="2"/>
+<text x="90" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#575e68" textLength="226" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Auth0: the setup</text>
+<rect x="91.5" y="181.5" width="437" height="167" rx="14.5" fill="#eef0f3" stroke="#828a94" stroke-width="3"/>
+<text x="264" y="227" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#1f2328" textLength="92" lengthAdjust="spacingAndGlyphs" xml:space="preserve">1.  User</text>
+<text x="284.5" y="278" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="29" font-weight="700" fill="#1f2328" textLength="51" lengthAdjust="spacingAndGlyphs" xml:space="preserve">abc</text>
+<text x="278.5" y="325" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" fill="#1f2328" textLength="63" lengthAdjust="spacingAndGlyphs" xml:space="preserve">logs in</text>
+<rect x="741.5" y="181.5" width="437" height="167" rx="14.5" fill="#dae8fc" stroke="#5a82be" stroke-width="3"/>
+<text x="914.5" y="227" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#1f2328" textLength="91" lengthAdjust="spacingAndGlyphs" xml:space="preserve">2.  Role</text>
+<text x="875" y="278" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="29" font-weight="700" fill="#1f2328" textLength="170" lengthAdjust="spacingAndGlyphs" xml:space="preserve">age-reader</text>
+<text x="864.5" y="325" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" fill="#1f2328" textLength="191" lengthAdjust="spacingAndGlyphs" xml:space="preserve">groups permissions</text>
+<rect x="1391.5" y="181.5" width="437" height="167" rx="14.5" fill="#dae8fc" stroke="#5a82be" stroke-width="3"/>
+<text x="1521" y="227" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#1f2328" textLength="178" lengthAdjust="spacingAndGlyphs" xml:space="preserve">3.  Permission</text>
+<text x="1542" y="278" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="29" font-weight="700" fill="#1f2328" textLength="136" lengthAdjust="spacingAndGlyphs" xml:space="preserve">read:age</text>
+<text x="1481" y="325" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" fill="#1f2328" textLength="258" lengthAdjust="spacingAndGlyphs" xml:space="preserve">belongs to the myapp API</text>
+<path d="M540 265L712 265" stroke="#1f2328" stroke-width="5" fill="none"/>
+<polygon points="730,265 706,253 706,277" fill="#1f2328"/>
+<text x="574.5" y="248.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" fill="#1f2328" textLength="121" lengthAdjust="spacingAndGlyphs" xml:space="preserve">has the role</text>
+<path d="M1190 265L1362 265" stroke="#1f2328" stroke-width="5" fill="none"/>
+<polygon points="1380,265 1356,253 1356,277" fill="#1f2328"/>
+<text x="1241.5" y="248.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" fill="#1f2328" textLength="87" lengthAdjust="spacingAndGlyphs" xml:space="preserve">contains</text>
+<path d="M960 375L960 427" stroke="#1f2328" stroke-width="5" fill="none"/>
+<polygon points="960,445 948,421 972,421" fill="#1f2328"/>
+<text x="990" y="419.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" fill="#1f2328" textLength="323" lengthAdjust="spacingAndGlyphs" xml:space="preserve">at the login, with RBAC enabled</text>
+<rect x="51" y="446" width="1818" height="238" rx="17" fill="#f7f9fb" stroke="#cdd3db" stroke-width="2"/>
+<text x="90" y="496" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#575e68" textLength="242" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The access token</text>
+<rect x="561.5" y="481.5" width="797" height="167" rx="14.5" fill="#e1d5e7" stroke="#8c69a0" stroke-width="3"/>
+<text x="906.5" y="527" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#1f2328" textLength="107" lengthAdjust="spacingAndGlyphs" xml:space="preserve">4.  Claim</text>
+<text x="730.5" y="578" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="29" font-weight="700" fill="#1f2328" textLength="459" lengthAdjust="spacingAndGlyphs" xml:space="preserve">&quot;permissions&quot;: [&quot;read:age&quot;]</text>
+<text x="741" y="625" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" fill="#1f2328" textLength="438" lengthAdjust="spacingAndGlyphs" xml:space="preserve">signed by Auth0, so any change is detected</text>
+<path d="M960 685L960 737" stroke="#1f2328" stroke-width="5" fill="none"/>
+<polygon points="960,755 948,731 972,731" fill="#1f2328"/>
+<text x="990" y="729.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" fill="#1f2328" textLength="242" lengthAdjust="spacingAndGlyphs" xml:space="preserve">sent with every request</text>
+<rect x="51" y="756" width="1818" height="268" rx="17" fill="#f7f9fb" stroke="#cdd3db" stroke-width="2"/>
+<text x="90" y="806" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#575e68" textLength="429" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The myapp API: Spring Security</text>
+<rect x="561.5" y="826.5" width="797" height="167" rx="14.5" fill="#ffe6cc" stroke="#cd8c00" stroke-width="3"/>
+<text x="882" y="872" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#1f2328" textLength="156" lengthAdjust="spacingAndGlyphs" xml:space="preserve">5.  Authority</text>
+<text x="756" y="923" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="29" font-weight="700" fill="#1f2328" textLength="408" lengthAdjust="spacingAndGlyphs" xml:space="preserve">hasAuthority(&quot;read:age&quot;)</text>
+<text x="695" y="970" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" fill="#1f2328" textLength="530" lengthAdjust="spacingAndGlyphs" xml:space="preserve">the claim becomes an authority, and the rule checks it</text>
+</svg>
