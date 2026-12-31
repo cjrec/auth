@@ -1,0 +1,15 @@
+server:
+  port: 6004
+
+spring:
+  application:
+    name: springauthserver
+  security:
+    oauth2:
+      authorizationserver:
+        # Our own address: becomes the "iss" claim in every token
+        issuer: http://localhost:6004
+
+myapp:
+  # Which API the tokens are for: must match "audiences" in myapplocalauth
+  audience: https://myapp-api

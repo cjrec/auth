@@ -1,0 +1,15 @@
+server:
+  port: 6004
+
+spring:
+  application:
+    name: simpleauthserver
+  jackson:
+    # Writes "accessToken" as "access_token", as OAuth2 requires
+    property-naming-strategy: SNAKE_CASE
+
+token:
+  # Our own address: becomes the "iss" claim in every token
+  issuer: http://localhost:6004
+  # Which API the tokens are for: must match "audiences" in myapplocalauth
+  audience: https://myapp-api

@@ -1,0 +1,21 @@
+server:
+  port: 6005
+
+spring:
+  application:
+    name: myapplocalauth
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          # Who issues the tokens: must match the token's "iss" exactly
+          issuer-uri: http://localhost:6004
+          # Who the tokens are for: must match "audience" in the auth server
+          audiences: https://myapp-api
+          # Which claim holds the permissions; no prefix, so "read:age" stays "read:age"
+          authorities-claim-name: scope
+          authority-prefix: ""
+
+cors:
+  # The address of spaapp: browsers let its page call this API
+  allowed-origin: http://localhost:6003

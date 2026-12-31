@@ -1,0 +1,59 @@
+HOW TO RUN SPRINGAUTHSERVER AND MYAPPLOCALAUTH
+
+springauthserver (port 6004) is our own auth server, built with Spring Authorization Server. It gives out the tokens.
+myapplocalauth (port 6005) is a copy of myapp, the age API. It only accepts tokens from springauthserver, not from Auth0.
+
+1. Start springauthserver. Open a terminal in the auth folder:
+
+   cd springauthserver
+   ./gradlew bootRun
+
+2. Start myapplocalauth. Open a second terminal in the auth folder:
+
+   cd myapplocalauth
+   ./gradlew bootRun
+
+3. Open these addresses in the browser:
+
+   http://localhost:6004/.well-known/openid-configuration
+   http://localhost:6004/oauth2/jwks
+
+4. Call myapplocalauth without a token. Open a third terminal. The answer is 401:
+
+   curl -i -H "Content-Type: application/json" -d '{"name":"Sam","dob":"2000-01-01"}' http://localhost:6005/api/v1/age
+
+5. Get a token. curl-client is the client ID, and admin is the client secret:
+
+   curl -u curl-client:admin -d grant_type=client_credentials -d scope=read:age http://localhost:6004/oauth2/token
+
+6. Copy the access_token from the answer, and call myapplocalauth with it. The answer is 200, with the age:
+
+   TOKEN=paste-the-access-token-here
+   curl -i -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" -d '{"name":"Sam","dob":"2000-01-01"}' http://localhost:6005/api/v1/age
+
+7. See what is inside the token:
+
+   echo $TOKEN | jq -R 'split(".")[1] | gsub("-";"+") | gsub("_";"/") | @base64d | fromjson'
+
+=================
+NOTES:
+
+The default client secret "admin" is only for local learning. Never do this on a real server.
+To set your own secret, start springauthserver with: CLIENT_SECRET=your-secret ./gradlew bootRun
+
+A token is valid for 5 minutes. After that, myapplocalauth answers 401 again (Spring allows 60 seconds more).
+
+Without "-d scope=read:age" in step 5, the token has no scope, and myapplocalauth answers 403.
+
+springauthserver creates a new key pair at every start. Get a new token after a restart.
+myapplocalauth keeps the old public key in memory for a while, so it can still accept an old token
+until it sees a token signed with the new key.
+
+See what is different from myapp. Run this in the auth folder:
+
+   git diff --no-index myapp/src myapplocalauth/src
+
+simpleauthserver uses the same port, so run only one of the two auth servers at a time.
+
+TO STOP: press Ctrl+C in both terminals.
+If a port is already in use, this shows which program uses it: lsof -i :6004
