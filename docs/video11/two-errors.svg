@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" style="max-width:100%;max-height:100vh;height:auto">
+<title>The same 401, for two reasons</title>
+<rect width="1920" height="1080" fill="#ffffff"/>
+<rect x="0" y="0" width="1920" height="80" fill="#eaeef3"/>
+<text x="48" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" fill="#1f2328" textLength="389" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The same 401, for two reasons</text>
+<text x="1598" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" fill="#575e68" textLength="274" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Run your own auth server</text>
+<text x="110" y="471" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="240" lengthAdjust="spacingAndGlyphs" xml:space="preserve">What we changed</text>
+<text x="630" y="471" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="348" lengthAdjust="spacingAndGlyphs" xml:space="preserve">What the API could still do</text>
+<text x="1330" y="471" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="224" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Error description</text>
+<path d="M110 520L1810 520" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="110" y="591" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="298" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Letters before the token</text>
+<text x="630" y="591" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="430" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Nothing: the header is not readable</text>
+<text x="1330" y="591" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="211" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Malformed token</text>
+<path d="M110 640L1810 640" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="110" y="711" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="284" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Letters in the signature</text>
+<text x="630" y="711" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="495" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Read the token, and check the signature</text>
+<text x="1330" y="711" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="201" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Invalid signature</text>
+<path d="M110 760L1810 760" stroke="#cdd3db" stroke-width="2" fill="none"/>
+</svg>

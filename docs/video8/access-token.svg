@@ -4,36 +4,43 @@
 <rect x="0" y="0" width="1920" height="80" fill="#eaeef3"/>
 <text x="48" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" fill="#1f2328" textLength="299" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Inside the access token</text>
 <text x="1444" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" fill="#575e68" textLength="428" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The spaapp login in the developer tools</text>
-<text x="85" y="195.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="64" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Field</text>
-<text x="255" y="195.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="77" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Value</text>
-<text x="1115" y="195.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="115" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Meaning</text>
-<path d="M85 241L1835 241" stroke="#cdd3db" stroke-width="2" fill="none"/>
-<text x="85" y="306.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="48" lengthAdjust="spacingAndGlyphs" xml:space="preserve">iss</text>
-<text x="255" y="306.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="672" lengthAdjust="spacingAndGlyphs" xml:space="preserve">https://dev-ucswg7inuq72bqai.us.auth0.com/</text>
-<text x="1115" y="308.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="257" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Who made the token</text>
-<path d="M85 354L1835 354" stroke="#cdd3db" stroke-width="2" fill="none"/>
-<text x="85" y="419.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="48" lengthAdjust="spacingAndGlyphs" xml:space="preserve">sub</text>
-<text x="255" y="419.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="480" lengthAdjust="spacingAndGlyphs" xml:space="preserve">auth0|6b2ee564f7109767c6bc1023</text>
-<text x="1115" y="421.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="139" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Which user</text>
-<path d="M85 467L1835 467" stroke="#cdd3db" stroke-width="2" fill="none"/>
-<text x="85" y="532.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="48" lengthAdjust="spacingAndGlyphs" xml:space="preserve">aud</text>
-<text x="255" y="532.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="560" lengthAdjust="spacingAndGlyphs" xml:space="preserve">https://myapp-api, and .../userinfo</text>
-<text x="1115" y="534.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="313" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Which APIs may accept it</text>
-<path d="M85 580L1835 580" stroke="#cdd3db" stroke-width="2" fill="none"/>
-<text x="85" y="645.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="48" lengthAdjust="spacingAndGlyphs" xml:space="preserve">iat</text>
-<text x="255" y="645.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="160" lengthAdjust="spacingAndGlyphs" xml:space="preserve">1798282481</text>
-<text x="1115" y="647.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="226" lengthAdjust="spacingAndGlyphs" xml:space="preserve">When it was made</text>
-<path d="M85 693L1835 693" stroke="#cdd3db" stroke-width="2" fill="none"/>
-<text x="85" y="758.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="48" lengthAdjust="spacingAndGlyphs" xml:space="preserve">exp</text>
-<text x="255" y="758.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="160" lengthAdjust="spacingAndGlyphs" xml:space="preserve">1798368881</text>
-<text x="1115" y="760.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="431" lengthAdjust="spacingAndGlyphs" xml:space="preserve">When it ends: 86400 seconds later</text>
-<path d="M85 806L1835 806" stroke="#cdd3db" stroke-width="2" fill="none"/>
-<text x="85" y="871.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="48" lengthAdjust="spacingAndGlyphs" xml:space="preserve">azp</text>
-<text x="255" y="871.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="512" lengthAdjust="spacingAndGlyphs" xml:space="preserve">G2lhTjZpgtBGGafJyKNLfjWApqXrMgHB</text>
-<text x="1115" y="873.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="390" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Which application got it: spaapp</text>
-<path d="M85 919L1835 919" stroke="#cdd3db" stroke-width="2" fill="none"/>
-<text x="85" y="984.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="80" lengthAdjust="spacingAndGlyphs" xml:space="preserve">scope</text>
-<text x="255" y="984.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="320" lengthAdjust="spacingAndGlyphs" xml:space="preserve">openid profile email</text>
-<text x="1115" y="986.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="375" lengthAdjust="spacingAndGlyphs" xml:space="preserve">What the application asked for</text>
-<path d="M85 1032L1835 1032" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="60" y="181.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="64" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Field</text>
+<text x="280" y="181.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="77" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Value</text>
+<text x="1160" y="181.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="115" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Meaning</text>
+<path d="M60 216L1860 216" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="60" y="270.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="48" lengthAdjust="spacingAndGlyphs" xml:space="preserve">iss</text>
+<text x="280" y="270.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="672" lengthAdjust="spacingAndGlyphs" xml:space="preserve">https://dev-ucswg7inuq72bqai.us.auth0.com/</text>
+<text x="1160" y="272.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="257" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Who made the token</text>
+<path d="M60 307L1860 307" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="60" y="361.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="48" lengthAdjust="spacingAndGlyphs" xml:space="preserve">sub</text>
+<text x="280" y="361.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="480" lengthAdjust="spacingAndGlyphs" xml:space="preserve">auth0|6b2ee564f7109767c6bc1023</text>
+<text x="1160" y="363.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="139" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Which user</text>
+<path d="M60 398L1860 398" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="60" y="452.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="48" lengthAdjust="spacingAndGlyphs" xml:space="preserve">aud</text>
+<text x="280" y="452.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="272" lengthAdjust="spacingAndGlyphs" xml:space="preserve">https://myapp-api</text>
+<text x="1160" y="454.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="326" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The API that may accept it</text>
+<path d="M60 489L1860 489" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="280" y="543.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="800" lengthAdjust="spacingAndGlyphs" xml:space="preserve">https://dev-ucswg7inuq72bqai.us.auth0.com/userinfo</text>
+<text x="1160" y="545.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="320" lengthAdjust="spacingAndGlyphs" xml:space="preserve">User information at Auth0</text>
+<path d="M60 580L1860 580" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="60" y="634.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="48" lengthAdjust="spacingAndGlyphs" xml:space="preserve">iat</text>
+<text x="280" y="634.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="160" lengthAdjust="spacingAndGlyphs" xml:space="preserve">1798713834</text>
+<text x="1160" y="636.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="226" lengthAdjust="spacingAndGlyphs" xml:space="preserve">When it was made</text>
+<path d="M60 671L1860 671" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="60" y="725.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="48" lengthAdjust="spacingAndGlyphs" xml:space="preserve">exp</text>
+<text x="280" y="725.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="160" lengthAdjust="spacingAndGlyphs" xml:space="preserve">1798800234</text>
+<text x="1160" y="727.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="431" lengthAdjust="spacingAndGlyphs" xml:space="preserve">When it ends: 86400 seconds later</text>
+<path d="M60 762L1860 762" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="60" y="816.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="48" lengthAdjust="spacingAndGlyphs" xml:space="preserve">azp</text>
+<text x="280" y="816.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="512" lengthAdjust="spacingAndGlyphs" xml:space="preserve">G2lhTjZpgtBGGafJyKNLfjWApqXrMgHB</text>
+<text x="1160" y="818.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="287" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Which application got it</text>
+<path d="M60 853L1860 853" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="60" y="907.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="80" lengthAdjust="spacingAndGlyphs" xml:space="preserve">scope</text>
+<text x="280" y="907.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="320" lengthAdjust="spacingAndGlyphs" xml:space="preserve">openid profile email</text>
+<text x="1160" y="909.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="375" lengthAdjust="spacingAndGlyphs" xml:space="preserve">What the application asked for</text>
+<path d="M60 944L1860 944" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="60" y="998.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="176" lengthAdjust="spacingAndGlyphs" xml:space="preserve">permissions</text>
+<text x="280" y="998.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" fill="#1f2328" textLength="128" lengthAdjust="spacingAndGlyphs" xml:space="preserve">read:age</text>
+<text x="1160" y="1000.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="271" lengthAdjust="spacingAndGlyphs" xml:space="preserve">What the user may do</text>
+<path d="M60 1035L1860 1035" stroke="#cdd3db" stroke-width="2" fill="none"/>
 </svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" style="max-width:100%;max-height:100vh;height:auto">
+<title>RSA: two keys that belong together</title>
+<rect width="1920" height="1080" fill="#ffffff"/>
+<rect x="0" y="0" width="1920" height="80" fill="#eaeef3"/>
+<text x="48" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" fill="#1f2328" textLength="451" lengthAdjust="spacingAndGlyphs" xml:space="preserve">RSA: two keys that belong together</text>
+<text x="1598" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" fill="#575e68" textLength="274" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Run your own auth server</text>
+<rect x="121.5" y="191.5" width="377" height="127" rx="14.5" fill="#f8cecc" stroke="#b85450" stroke-width="3"/>
+<text x="258.5" y="245" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1f2328" textLength="103" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Prime p</text>
+<text x="220.5" y="285.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" fill="#1f2328" textLength="179" lengthAdjust="spacingAndGlyphs" xml:space="preserve">very large, secret</text>
+<rect x="121.5" y="401.5" width="377" height="127" rx="14.5" fill="#f8cecc" stroke="#b85450" stroke-width="3"/>
+<text x="258" y="455" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1f2328" textLength="104" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Prime q</text>
+<text x="220.5" y="495.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" fill="#1f2328" textLength="179" lengthAdjust="spacingAndGlyphs" xml:space="preserve">very large, secret</text>
+<rect x="1401.5" y="296.5" width="397" height="127" rx="14.5" fill="#dae8fc" stroke="#5a82be" stroke-width="3"/>
+<text x="1544" y="350" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1f2328" textLength="112" lengthAdjust="spacingAndGlyphs" xml:space="preserve">n = p x q</text>
+<text x="1480" y="390.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" fill="#1f2328" textLength="240" lengthAdjust="spacingAndGlyphs" xml:space="preserve">everybody may know it</text>
+<path d="M520 290L1362 290" stroke="#117a37" stroke-width="5" fill="none"/>
+<polygon points="1380,290 1356,302 1356,278" fill="#117a37"/>
+<text x="850.5" y="262" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#117a37" textLength="199" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Multiply: easy</text>
+<path d="M1380 430L538 430" stroke="#be1e2d" stroke-width="5" fill="none"/>
+<polygon points="520,430 544,418 544,442" fill="#be1e2d"/>
+<path d="M925 455L975 405M925 405L975 455" stroke="#be1e2d" stroke-width="9" fill="none"/>
+<text x="655" y="502" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#be1e2d" textLength="590" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Find p and q again: practically impossible</text>
+<path d="M310 540L310 702" stroke="#1f2328" stroke-width="5" fill="none"/>
+<polygon points="310,720 298,696 322,696" fill="#1f2328"/>
+<path d="M1600 435L1600 702" stroke="#1f2328" stroke-width="5" fill="none"/>
+<polygon points="1600,720 1588,696 1612,696" fill="#1f2328"/>
+<rect x="121.5" y="731.5" width="697" height="167" rx="14.5" fill="#f8cecc" stroke="#b85450" stroke-width="3"/>
+<text x="393" y="784" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1f2328" textLength="154" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Private key</text>
+<text x="351.5" y="824.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" fill="#1f2328" textLength="237" lengthAdjust="spacingAndGlyphs" xml:space="preserve">calculated with p and q</text>
+<text x="351" y="866.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" fill="#1f2328" textLength="238" lengthAdjust="spacingAndGlyphs" xml:space="preserve">stays in the auth server</text>
+<rect x="1101.5" y="731.5" width="697" height="167" rx="14.5" fill="#dae8fc" stroke="#5a82be" stroke-width="3"/>
+<text x="1324.5" y="784" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1f2328" textLength="251" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Public key: n and e</text>
+<text x="1303" y="824.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" fill="#1f2328" textLength="294" lengthAdjust="spacingAndGlyphs" xml:space="preserve">published by the auth server</text>
+<text x="1344.5" y="866.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" fill="#1f2328" textLength="211" lengthAdjust="spacingAndGlyphs" xml:space="preserve">every API can read it</text>
+<text x="621" y="991" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" fill="#575e68" textLength="678" lengthAdjust="spacingAndGlyphs" xml:space="preserve">RSA: Ron Rivest, Adi Shamir, Leonard Adleman (1977)</text>
+</svg>

@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" style="max-width:100%;max-height:100vh;height:auto">
-<title>What does the browser see?</title>
+<title>What can we see in Chrome?</title>
 <rect width="1920" height="1080" fill="#ffffff"/>
 <rect x="0" y="0" width="1920" height="80" fill="#eaeef3"/>
-<text x="48" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" fill="#1f2328" textLength="365" lengthAdjust="spacingAndGlyphs" xml:space="preserve">What does the browser see?</text>
+<text x="48" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" fill="#1f2328" textLength="369" lengthAdjust="spacingAndGlyphs" xml:space="preserve">What can we see in Chrome?</text>
 <text x="1444" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" fill="#575e68" textLength="428" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The spaapp login in the developer tools</text>
 <text x="540" y="195.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="233" lengthAdjust="spacingAndGlyphs" xml:space="preserve">webapp (video 6)</text>
 <text x="1130" y="195.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="255" lengthAdjust="spacingAndGlyphs" xml:space="preserve">spaapp (this video)</text>
@@ -12,7 +12,7 @@
 <text x="1130" y="308.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="223" lengthAdjust="spacingAndGlyphs" xml:space="preserve">All of it, in Sources</text>
 <path d="M110 354L1810 354" stroke="#cdd3db" stroke-width="2" fill="none"/>
 <text x="110" y="421.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="282" lengthAdjust="spacingAndGlyphs" xml:space="preserve">state and code_verifier</text>
-<text x="540" y="421.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="357" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Only the state, in the address</text>
+<text x="540" y="421.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="311" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Only the state, in the URL</text>
 <text x="1130" y="421.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="334" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Both, in the session storage</text>
 <path d="M110 467L1810 467" stroke="#cdd3db" stroke-width="2" fill="none"/>
 <text x="110" y="534.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="178" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Token request</text>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" style="max-width:100%;max-height:100vh;height:auto">
+<title>RS256: sign and check</title>
+<rect width="1920" height="1080" fill="#ffffff"/>
+<rect x="0" y="0" width="1920" height="80" fill="#eaeef3"/>
+<text x="48" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" fill="#1f2328" textLength="744" lengthAdjust="spacingAndGlyphs" xml:space="preserve">RS256: sign with the private key, check with the public key</text>
+<text x="1598" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" fill="#575e68" textLength="274" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Run your own auth server</text>
+<rect x="51" y="111" width="888" height="928" rx="17" fill="#f7f9fb" stroke="#cdd3db" stroke-width="2"/>
+<text x="90" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#1f2328" textLength="424" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Auth server: create the token</text>
+<rect x="981" y="111" width="888" height="928" rx="17" fill="#f7f9fb" stroke="#cdd3db" stroke-width="2"/>
+<text x="1020" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#1f2328" textLength="301" lengthAdjust="spacingAndGlyphs" xml:space="preserve">API: check the token</text>
+<rect x="111.5" y="201.5" width="437" height="107" rx="14.5" fill="#eef0f3" stroke="#828a94" stroke-width="3"/>
+<text x="192.5" y="245" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1f2328" textLength="275" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Header and payload</text>
+<text x="266.5" y="285.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" fill="#1f2328" textLength="127" lengthAdjust="spacingAndGlyphs" xml:space="preserve">of the token</text>
+<path d="M330 315L330 407" stroke="#1f2328" stroke-width="5" fill="none"/>
+<polygon points="330,425 318,401 342,401" fill="#1f2328"/>
+<text x="350" y="379" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#1f2328" textLength="123" lengthAdjust="spacingAndGlyphs" xml:space="preserve">SHA-256</text>
+<rect x="111.5" y="431.5" width="437" height="107" rx="14.5" fill="#e1d5e7" stroke="#8c69a0" stroke-width="3"/>
+<text x="294.5" y="475" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1f2328" textLength="71" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Hash</text>
+<text x="264" y="515.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" fill="#1f2328" textLength="132" lengthAdjust="spacingAndGlyphs" xml:space="preserve">a short value</text>
+<path d="M330 545L330 757" stroke="#1f2328" stroke-width="5" fill="none"/>
+<polygon points="330,775 318,751 342,751" fill="#1f2328"/>
+<rect x="591.5" y="606.5" width="307" height="107" rx="14.5" fill="#f8cecc" stroke="#b85450" stroke-width="3"/>
+<text x="668" y="650" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1f2328" textLength="154" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Private key</text>
+<text x="711.5" y="690.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" fill="#1f2328" textLength="67" lengthAdjust="spacingAndGlyphs" xml:space="preserve">secret</text>
+<path d="M585 660L358 660" stroke="#1f2328" stroke-width="5" fill="none"/>
+<polygon points="340,660 364,648 364,672" fill="#1f2328"/>
+<text x="256" y="671" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#1f2328" textLength="54" lengthAdjust="spacingAndGlyphs" xml:space="preserve">sign</text>
+<rect x="111.5" y="781.5" width="437" height="107" rx="14.5" fill="#d5e8d4" stroke="#649650" stroke-width="3"/>
+<text x="263" y="825" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1f2328" textLength="134" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Signature</text>
+<text x="217" y="865.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" fill="#1f2328" textLength="226" lengthAdjust="spacingAndGlyphs" xml:space="preserve">third part of the token</text>
+<rect x="1031.5" y="201.5" width="397" height="107" rx="14.5" fill="#eef0f3" stroke="#828a94" stroke-width="3"/>
+<text x="1092.5" y="245" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1f2328" textLength="275" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Header and payload</text>
+<text x="1166.5" y="285.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" fill="#1f2328" textLength="127" lengthAdjust="spacingAndGlyphs" xml:space="preserve">of the token</text>
+<path d="M1230 315L1230 407" stroke="#1f2328" stroke-width="5" fill="none"/>
+<polygon points="1230,425 1218,401 1242,401" fill="#1f2328"/>
+<text x="1250" y="379" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#1f2328" textLength="123" lengthAdjust="spacingAndGlyphs" xml:space="preserve">SHA-256</text>
+<rect x="1031.5" y="431.5" width="397" height="107" rx="14.5" fill="#e1d5e7" stroke="#8c69a0" stroke-width="3"/>
+<text x="1194.5" y="475" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1f2328" textLength="71" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Hash</text>
+<text x="1146.5" y="515.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" fill="#1f2328" textLength="167" lengthAdjust="spacingAndGlyphs" xml:space="preserve">calculated again</text>
+<rect x="1471.5" y="201.5" width="357" height="107" rx="14.5" fill="#d5e8d4" stroke="#649650" stroke-width="3"/>
+<text x="1583" y="245" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1f2328" textLength="134" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Signature</text>
+<text x="1572.5" y="285.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" fill="#1f2328" textLength="155" lengthAdjust="spacingAndGlyphs" xml:space="preserve">from the token</text>
+<rect x="1471.5" y="431.5" width="357" height="107" rx="14.5" fill="#dae8fc" stroke="#5a82be" stroke-width="3"/>
+<text x="1580" y="475" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1f2328" textLength="140" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Public key</text>
+<text x="1570" y="515.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" fill="#1f2328" textLength="160" lengthAdjust="spacingAndGlyphs" xml:space="preserve">from the JWKS</text>
+<path d="M1230 545L1230 627" stroke="#1f2328" stroke-width="5" fill="none"/>
+<polygon points="1230,645 1218,621 1242,621" fill="#1f2328"/>
+<path d="M1650 545L1650 627" stroke="#1f2328" stroke-width="5" fill="none"/>
+<polygon points="1650,645 1638,621 1662,621" fill="#1f2328"/>
+<path d="M1650 315L1650 425" stroke="#1f2328" stroke-width="5" fill="none"/>
+<rect x="1031.5" y="651.5" width="797" height="107" rx="14.5" fill="#ffe6cc" stroke="#cd8c00" stroke-width="3"/>
+<text x="1172" y="695" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1f2328" textLength="516" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Do the hash and the signature match?</text>
+<text x="1285" y="735.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" fill="#1f2328" textLength="290" lengthAdjust="spacingAndGlyphs" xml:space="preserve">checked with the public key</text>
+<path d="M1230 765L1230 847" stroke="#117a37" stroke-width="5" fill="none"/>
+<polygon points="1230,865 1218,841 1242,841" fill="#117a37"/>
+<path d="M1650 765L1650 847" stroke="#be1e2d" stroke-width="5" fill="none"/>
+<polygon points="1650,865 1638,841 1662,841" fill="#be1e2d"/>
+<text x="1250" y="826" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#117a37" textLength="49" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Yes</text>
+<text x="1670" y="826" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#be1e2d" textLength="37" lengthAdjust="spacingAndGlyphs" xml:space="preserve">No</text>
+<rect x="1031.5" y="871.5" width="377" height="107" rx="14.5" fill="#d5e8d4" stroke="#649650" stroke-width="3"/>
+<text x="1117.5" y="915" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1f2328" textLength="205" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Signature valid</text>
+<text x="1116" y="955.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" fill="#1f2328" textLength="208" lengthAdjust="spacingAndGlyphs" xml:space="preserve">other checks follow</text>
+<rect x="1451.5" y="871.5" width="377" height="107" rx="14.5" fill="#f8cecc" stroke="#b85450" stroke-width="3"/>
+<text x="1517.5" y="915" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1f2328" textLength="245" lengthAdjust="spacingAndGlyphs" xml:space="preserve">401 Unauthorized</text>
+<text x="1557" y="955.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" fill="#1f2328" textLength="166" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Invalid signature</text>
+</svg>

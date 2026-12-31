@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" style="max-width:100%;max-height:100vh;height:auto">
+<title>Account linking: one person, two logins</title>
+<rect width="1920" height="1080" fill="#ffffff"/>
+<rect x="0" y="0" width="1920" height="80" fill="#eaeef3"/>
+<text x="48" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" fill="#1f2328" textLength="491" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Account linking: one person, two logins</text>
+<text x="1636" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" fill="#575e68" textLength="236" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Continue with Google</text>
+<text x="115.5" y="202.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#1f2328" textLength="409" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Without linking: two users</text>
+<text x="755.5" y="202.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#1f2328" textLength="369" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The user confirms once</text>
+<text x="1408" y="202.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#1f2328" textLength="344" lengthAdjust="spacingAndGlyphs" xml:space="preserve">After linking: one user</text>
+<rect x="62.5" y="272.5" width="515" height="235" rx="15.5" fill="#dae8fc" stroke="#f06900" stroke-width="5"/>
+<text x="90" y="326" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#1f2328" textLength="222" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Password login</text>
+<text x="90" y="378.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" fill="#1f2328" textLength="221" lengthAdjust="spacingAndGlyphs" xml:space="preserve">sam@example.com</text>
+<text x="90" y="420.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" fill="#1f2328" textLength="150" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Email verified</text>
+<text x="90" y="460.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="24" font-weight="700" fill="#1f2328" textLength="252" lengthAdjust="spacingAndGlyphs" xml:space="preserve">sub: auth0|5f7c...</text>
+<rect x="62.5" y="612.5" width="515" height="235" rx="15.5" fill="#d5e8d4" stroke="#f06900" stroke-width="5"/>
+<text x="90" y="666" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#1f2328" textLength="184" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Google login</text>
+<text x="90" y="718.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" fill="#1f2328" textLength="221" lengthAdjust="spacingAndGlyphs" xml:space="preserve">sam@example.com</text>
+<text x="90" y="760.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" fill="#1f2328" textLength="150" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Email verified</text>
+<text x="90" y="800.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="24" font-weight="700" fill="#1f2328" textLength="364" lengthAdjust="spacingAndGlyphs" xml:space="preserve">sub: google-oauth2|1234...</text>
+<rect x="682.5" y="402.5" width="515" height="315" rx="15.5" fill="#ffe6cc" stroke="#f06900" stroke-width="5"/>
+<text x="710" y="456" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#1f2328" textLength="278" lengthAdjust="spacingAndGlyphs" xml:space="preserve">What the user sees</text>
+<text x="710" y="508.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" fill="#1f2328" textLength="331" lengthAdjust="spacingAndGlyphs" xml:space="preserve">You already have an account</text>
+<text x="710" y="550.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" fill="#1f2328" textLength="166" lengthAdjust="spacingAndGlyphs" xml:space="preserve">with this email.</text>
+<text x="710" y="592.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" fill="#1f2328" textLength="231" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Enter your password</text>
+<text x="710" y="634.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" fill="#1f2328" textLength="219" lengthAdjust="spacingAndGlyphs" xml:space="preserve">to connect Google.</text>
+<rect x="1302.5" y="362.5" width="555" height="395" rx="15.5" fill="#e1d5e7" stroke="#f06900" stroke-width="5"/>
+<text x="1330" y="416" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#1f2328" textLength="130" lengthAdjust="spacingAndGlyphs" xml:space="preserve">One user</text>
+<text x="1330" y="468.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" fill="#1f2328" textLength="221" lengthAdjust="spacingAndGlyphs" xml:space="preserve">sam@example.com</text>
+<text x="1330" y="508.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="24" font-weight="700" fill="#1f2328" textLength="252" lengthAdjust="spacingAndGlyphs" xml:space="preserve">sub: auth0|5f7c...</text>
+<text x="1330" y="594.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#1f2328" textLength="123" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Identities:</text>
+<text x="1330" y="636.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" fill="#1f2328" textLength="217" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Password (primary)</text>
+<text x="1330" y="678.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" fill="#1f2328" textLength="84" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Google</text>
+<path d="M588 390L654 500" stroke="#1f2328" stroke-width="5" fill="none"/>
+<polygon points="672,500 648,488 648,512" fill="#1f2328"/>
+<path d="M588 730L654 620" stroke="#1f2328" stroke-width="5" fill="none"/>
+<polygon points="672,620 648,608 648,632" fill="#1f2328"/>
+<path d="M1208 560L1274 560" stroke="#1f2328" stroke-width="5" fill="none"/>
+<polygon points="1292,560 1268,548 1268,572" fill="#1f2328"/>
+<text x="487" y="971" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#117a37" textLength="946" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Both logins now give the same sub, so our own database has one user.</text>
+</svg>

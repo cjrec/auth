@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" style="max-width:100%;max-height:100vh;height:auto">
+<title>What is an origin?</title>
+<rect width="1920" height="1080" fill="#ffffff"/>
+<rect x="0" y="0" width="1920" height="80" fill="#eaeef3"/>
+<text x="48" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" fill="#1f2328" textLength="225" lengthAdjust="spacingAndGlyphs" xml:space="preserve">What is an origin?</text>
+<text x="1518" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" fill="#575e68" textLength="354" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Login in a single page application</text>
+<rect x="377.5" y="151.5" width="1055" height="677" rx="18.5" fill="none" stroke="#cdd3db" stroke-width="3"/>
+<text x="854" y="201.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#1f2328" textLength="102" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Origin</text>
+<text x="90" y="361.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#1f2328" textLength="153" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Our page</text>
+<text x="90" y="405" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" fill="#575e68" textLength="95" lengthAdjust="spacingAndGlyphs" xml:space="preserve">spaapp</text>
+<text x="90" y="551.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#1f2328" textLength="128" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The API</text>
+<text x="90" y="595" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" fill="#575e68" textLength="88" lengthAdjust="spacingAndGlyphs" xml:space="preserve">myapp</text>
+<text x="494.5" y="268" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#575e68" textLength="121" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Scheme</text>
+<rect x="401" y="301" width="308" height="138" rx="13" fill="#f7f9fb" stroke="#cdd3db" stroke-width="2"/>
+<text x="471" y="384" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="40" fill="#1f2328" textLength="168" lengthAdjust="spacingAndGlyphs" xml:space="preserve">http://</text>
+<rect x="401" y="491" width="308" height="138" rx="13" fill="#f7f9fb" stroke="#cdd3db" stroke-width="2"/>
+<text x="471" y="574" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="40" fill="#1f2328" textLength="168" lengthAdjust="spacingAndGlyphs" xml:space="preserve">http://</text>
+<rect x="401" y="681" width="308" height="98" rx="13" fill="#d5e8d4" stroke="#117a37" stroke-width="2"/>
+<text x="510" y="742.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#117a37" textLength="90" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Same</text>
+<text x="864.5" y="268" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#575e68" textLength="71" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Host</text>
+<rect x="741" y="301" width="318" height="138" rx="13" fill="#f7f9fb" stroke="#cdd3db" stroke-width="2"/>
+<text x="792" y="384" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="40" fill="#1f2328" textLength="216" lengthAdjust="spacingAndGlyphs" xml:space="preserve">localhost</text>
+<rect x="741" y="491" width="318" height="138" rx="13" fill="#f7f9fb" stroke="#cdd3db" stroke-width="2"/>
+<text x="792" y="574" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="40" fill="#1f2328" textLength="216" lengthAdjust="spacingAndGlyphs" xml:space="preserve">localhost</text>
+<rect x="741" y="681" width="318" height="98" rx="13" fill="#d5e8d4" stroke="#117a37" stroke-width="2"/>
+<text x="855" y="742.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#117a37" textLength="90" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Same</text>
+<text x="1218.5" y="268" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#575e68" textLength="63" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Port</text>
+<rect x="1091" y="301" width="318" height="138" rx="13" fill="#f7f9fb" stroke="#cdd3db" stroke-width="2"/>
+<text x="1190" y="384" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="40" fill="#1f2328" textLength="120" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:6003</text>
+<rect x="1091" y="491" width="318" height="138" rx="13" fill="#f7f9fb" stroke="#cdd3db" stroke-width="2"/>
+<text x="1190" y="574" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="40" fill="#1f2328" textLength="120" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:6001</text>
+<rect x="1091" y="681" width="318" height="98" rx="13" fill="#f8cecc" stroke="#be1e2d" stroke-width="2"/>
+<text x="1178.5" y="742.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#be1e2d" textLength="143" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Different</text>
+<text x="1631" y="268" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#575e68" textLength="68" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Path</text>
+<rect x="1491" y="301" width="348" height="138" rx="13" fill="#f7f9fb" stroke="#cdd3db" stroke-width="2"/>
+<text x="1533" y="384" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="40" fill="#575e68" textLength="264" lengthAdjust="spacingAndGlyphs" xml:space="preserve">/index.html</text>
+<rect x="1491" y="491" width="348" height="138" rx="13" fill="#f7f9fb" stroke="#cdd3db" stroke-width="2"/>
+<text x="1533" y="574" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="40" fill="#575e68" textLength="264" lengthAdjust="spacingAndGlyphs" xml:space="preserve">/api/v1/age</text>
+<rect x="1491" y="681" width="348" height="98" rx="13" fill="#eef0f3" stroke="#575e68" stroke-width="2"/>
+<text x="1545.5" y="742.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#575e68" textLength="239" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Does not count</text>
+<rect x="301" y="891" width="1318" height="108" rx="15" fill="#f7f9fb" stroke="#cdd3db" stroke-width="2"/>
+<text x="493" y="959" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#1f2328" textLength="934" lengthAdjust="spacingAndGlyphs" xml:space="preserve">One part is different, so these are two different origins</text>
+</svg>

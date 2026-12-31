@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" style="max-width:100%;max-height:100vh;height:auto">
+<title>What Spring Authorization Server does for us</title>
+<rect width="1920" height="1080" fill="#ffffff"/>
+<rect x="0" y="0" width="1920" height="80" fill="#eaeef3"/>
+<text x="48" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" fill="#1f2328" textLength="573" lengthAdjust="spacingAndGlyphs" xml:space="preserve">What Spring Authorization Server does for us</text>
+<text x="1598" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" fill="#575e68" textLength="274" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Run your own auth server</text>
+<text x="630" y="231" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="234" lengthAdjust="spacingAndGlyphs" xml:space="preserve">simpleauthserver</text>
+<text x="1110" y="231" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#575e68" textLength="230" lengthAdjust="spacingAndGlyphs" xml:space="preserve">springauthserver</text>
+<path d="M70 280L1850 280" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="70" y="351" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="154" lengthAdjust="spacingAndGlyphs" xml:space="preserve">RSA key pair</text>
+<text x="630" y="351" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="128" lengthAdjust="spacingAndGlyphs" xml:space="preserve">KeyConfig</text>
+<text x="1110" y="351" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="286" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Created by Spring Boot</text>
+<path d="M70 400L1850 400" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="70" y="471" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="395" lengthAdjust="spacingAndGlyphs" xml:space="preserve">openid-configuration and JWKS</text>
+<text x="630" y="471" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="198" lengthAdjust="spacingAndGlyphs" xml:space="preserve">PublicEndpoints</text>
+<text x="1110" y="471" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="81" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Built in</text>
+<path d="M70 520L1850 520" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="70" y="591" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="379" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Token endpoint, and its checks</text>
+<text x="630" y="591" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="200" lengthAdjust="spacingAndGlyphs" xml:space="preserve">TokenController</text>
+<text x="1110" y="591" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="81" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Built in</text>
+<path d="M70 640L1850 640" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="70" y="711" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="342" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Token: claims and signature</text>
+<text x="630" y="711" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="168" lengthAdjust="spacingAndGlyphs" xml:space="preserve">TokenService</text>
+<text x="1110" y="711" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="396" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Built in, we only set the audience</text>
+<path d="M70 760L1850 760" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="70" y="831" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="156" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Client secret</text>
+<text x="630" y="831" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="220" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Compared as text</text>
+<text x="1110" y="831" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="204" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Stored as a hash</text>
+<path d="M70 880L1850 880" stroke="#cdd3db" stroke-width="2" fill="none"/>
+<text x="70" y="951" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="170" lengthAdjust="spacingAndGlyphs" xml:space="preserve">OAuth2 flows</text>
+<text x="630" y="951" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="271" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Client credentials only</text>
+<text x="1110" y="951" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" fill="#1f2328" textLength="598" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Also authorization code with PKCE, refresh token</text>
+<path d="M70 1000L1850 1000" stroke="#cdd3db" stroke-width="2" fill="none"/>
+</svg>
